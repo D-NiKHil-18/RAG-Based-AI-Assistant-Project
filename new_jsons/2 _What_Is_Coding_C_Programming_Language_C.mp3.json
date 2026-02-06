@@ -1,0 +1,362 @@
+{
+    "chunks": [
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 0.0,
+            "end": 26.5,
+            "text": " Guys, through this video, you will understand the meaning of coding and the right reason for programming.  Guys, what I am going to tell you in this video, I wish someone had told me 5-6 years ago.  So, it would have been fun. My life would have changed a little.  According to which I have learned to do programming, it would have changed a little.  Guys, you do anything through the computer. You write in SQL, you write in Python, you write in anything."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 26.5,
+            "end": 54.5,
+            "text": " I have learned this tutorial here. But still I generally talk to you that in any language, if you write any code, then why is programming done?  Can't we tell the computer to write the hello word? Do this, do that. Why can't we do this?  I tell you this today.  Guys, coding or programming in any language is a means of interaction between us and the computer.  It is a means by which we tell the computer what we want to do."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 54.5,
+            "end": 92.5,
+            "text": " Just like I am using Hindi to express my feelings and explaining to you what C language is, why do we do programming, why do we do coding.  Similarly, to tell the computer that you want to write the hello word on the screen or you want to record your audio or you want to watch a movie.  To make such computer programs, you have to use a language.  To interact with the computer, you have to use a thing, you have to use a programming language, you have to use a medium.  This is the medium of coding, this is the medium of programming language, by which you tell your CPU what to do."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 92.5,
+            "end": 123.5,
+            "text": " Just like I am talking to you in Hindi, like I am telling you in Hindi or if you talk to someone in English,  In the same way, we express our thoughts, understand each other's feelings.  Similarly, to interact with the computer, you have to use a programming language.  Guys, do you like these videos? If you like any of these videos and you want me to keep making such videos, then hit the like button below.  Guys, a computer is a very dumb machine."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 123.5,
+            "end": 147.5,
+            "text": " Yes, you heard it right. A computer is a very dumb machine.  And to explain it, to explain its CPU, which is also called the brain of the computer, the central processing unit.  You must have heard it, if not, then I will tell you.  The instructions are executed there in the CPU, which is the brain of the computer.  So the CPU needs the exact language that is understood by it."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 148.5,
+            "end": 173.5,
+            "text": " If you send it instructions that copy this, copy that, it will copy it.  It needs the exact things in its language that how to do what.  And if you say in Hindi that print the hello world, do this, do that, then it will not understand at all.  This is the problem of the computer. That's why I called the computer a dumb machine.  Unfortunately, this language that the CPU understands, this is the language of zeros and ones."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 173.5,
+            "end": 192.5,
+            "text": " We can't say this. If we can say it, it will be very difficult to get us to do small things in our computer.  So what is the solution to this? Its solution is simple.  For this, you will have to go up a level of abstraction.  I will explain to you what I mean.  Guys, any computer system has abstraction layers in it."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 192.5,
+            "end": 219.5,
+            "text": " That is, the CPU language that understands, some other thing feeds it that language and it reacts accordingly.  The same layer of abstraction comes in your mouse and keyboard.  As soon as you press the button on your keyboard, it helps in traveling the instructions.  And from there, your instruction was in the language of the CPU, it reached the CPU.  Similarly, if you make any program, then you want to tell the CPU what you want to do."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 219.5,
+            "end": 232.5,
+            "text": " Which program do you want to launch? What do you want to do?  Where do you want to copy which file?  There are many aspects in programming and we will learn all those things in the tutorial series.  Basically, you just understand this now.  Don't be confused at all."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 232.5,
+            "end": 251.5,
+            "text": " The computer, the CPU is a dumb machine.  We write programming language to make its language.  That is, the programming language we write is compiled and converted into machine language.  Which the CPU finally understands.  And if we do this language in the natural language, then it will not be possible at all."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 251.5,
+            "end": 269.5,
+            "text": " Execute the instructions for the CPU.  Now I know that you are beginners, you are starting programming.  I told you all these things just to make you understand.  Now, in general, you just understand that we cannot talk directly to the computer.  We cannot talk to it in English, Hindi, Punjabi, Urdu."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 269.5,
+            "end": 291.5,
+            "text": " We need a programming language with which we can interact.  The programming language, just like you have to learn French, German, this kind of language.  Similarly, you will have to learn this language too.  And this course is for this reason that I am going to explain this programming language to you in this course.  Here you do not get confused, you do not understand that I told you that the computer does not understand the natural language."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 291.5,
+            "end": 306.5,
+            "text": " So you must be thinking that how do the virtual assistants work?  So guys, these virtual assistants are a program in themselves.  Which someone has written through a programming language.  Like Siri is yours and Microsoft's code is to come.  Whatever you say, it is a computer program."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 306.5,
+            "end": 328.5,
+            "text": " So this natural language processing also needs programming.  No technology has ever been made that you say something and understand the CPU directly and execute the instructions.  Like you say I need a website in which this is this, do this, click this, click this, click this, click this.  And automatically 100% 30 codes are generated.  There is no such technology available in today's date."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 328.5,
+            "end": 343.5,
+            "text": " You will have to do programming.  A human intervention will always be required.  That's why the demand for programming is increasing.  As new systems are coming in the market, it is not that programming is increasing.  AI machine learning has not yet reached that point."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 343.5,
+            "end": 362.5,
+            "text": " That you replace people, replace computer programmers.  And the demand for language like C programming is increasing.  According to that, we will see the jobs of C programming increasing in the market.  Guys, C's history has nothing to do with C's concept.  But still C's history is very interesting."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 362.5,
+            "end": 385.5,
+            "text": " I would like to tell you that C programming language was made by Dennis Ritchie in AT&T Bell Labs in 1972.  AT&T Bell Labs means American Telephone and Telegraph which is located in USA.  There Dennis Ritchie had established C programming.  It is not that C programming is the first programming language.  Many programming languages have come before C programming like B, BCPL."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 385.5,
+            "end": 412.5,
+            "text": " But the thing was that people enjoyed C programming without any advertisement, promotion or investment.  C programming caught up so fast that it became the first choice of programmers.  If I talk about the languages that came before C, then there are ALGOL, BCPL, BEAT.  Then came the traditional C in 1972.  Dennis Ritchie made the first version of C."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 412.5,
+            "end": 440.5,
+            "text": " And people enjoyed it so much that it became the first language.  The programming that we do today is very different from the programming that people used to do earlier.  Today we have IDE, fastest computers, we can do programming very well.  But in the old days, when people used to do programming, they did not have a good environment.  And programming was not as easy for them as it is for us today."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 440.5,
+            "end": 465.5,
+            "text": " That's why Dennis Ritchie is considered a genius.  Dennis Ritchie expired on October 12, 2011.  He gave a new shape to programming and he is worthy of being called a programming genius.  Dennis Ritchie added many good features to C programming.  Memory management, portability, mid-level, structured, recursion, pointers."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 465.5,
+            "end": 484.5,
+            "text": " He made all these things so easy that people started using C.  C was also machine independent.  You can compile it for any machine and it will be executed in that machine.  I just wanted to tell you why C came into existence.  Why did we have to make C?"
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 484.5,
+            "end": 498.5,
+            "text": " Why did Dennis Ritchie make C?  Why did people adopt C?  We have seen many examples in the software industry.  Where nothing good can be done.  And everyone came there."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 498.5,
+            "end": 510.5,
+            "text": " I want to give you an example.  Earlier Orkut used to run a social networking platform.  And today everyone has come to Facebook.  And Orkut was left behind by Facebook.  Similarly, there are many examples like browser, Google Chrome, better."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 510.5,
+            "end": 528.5,
+            "text": " So people left the Internet Explorer.  We have many more examples.  So you understand why people adopted C.  Why do people not adopt a simple, easy to use language?  In today's world, where tools and technology come and go day by day."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 528.5,
+            "end": 542.5,
+            "text": " Today, many companies are closed on a daily basis.  And a language that has been around for 50 years.  And now it is celebrating its 50th birthday.  That language will have to be good.  That's why it was liked by people for 50 years."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 542.5,
+            "end": 556.5,
+            "text": " I want to talk about a topic.  People say that C has already been replaced by C++, C hash, Java, Python.  Now C has no use.  Now C is behind.  So I will clear this doubt for you right now."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 556.5,
+            "end": 571.5,
+            "text": " See, the C programming language is still as powerful as it used to be.  And its demand is increasing day by day.  People will say that C++ is better than C.  But I want to tell you that to learn C++.  You will have to learn C concepts."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 571.5,
+            "end": 582.5,
+            "text": " And C++ is made through C.  C has been made by moving forward.  That's why its name is C++.  And D has not been given.  So the C++ made by Janis Taustrup."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 582.5,
+            "end": 598.5,
+            "text": " He made C++ by giving object-oriented features and some other new features in C.  So if you think that you will learn C++ directly like this.  Without learning C, I will tell you.  It is not like that.  If you learn C first, then learn C++."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 598.5,
+            "end": 608.5,
+            "text": " Then you will be able to become a good programmer.  I am making these things from my experience.  But I would like to tell you that the right way is that you learn C.  Then go to C++.  Because C has the basics."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 608.5,
+            "end": 622.5,
+            "text": " And then there are some advanced stuff in C++.  Like object-oriented programming.  Along with that, inheritance, polymorphism, classes, objects.  So it will be difficult to understand all these things for a beginner.  That's why I would say that a beginner should complete C."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 622.5,
+            "end": 635.5,
+            "text": " And believe me, if you are studying C.  Then you are making your basic fundamentals strong.  Once you understand the fundamentals of programming.  After that, you can learn any language anytime.  Because the basic thing should come to your mind."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 635.5,
+            "end": 647.5,
+            "text": " After that, you learn anything, how to learn.  Once you know how the computer is working.  How are all these things working.  Variables, functions, conditionals.  All these things are almost the same in every language."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 647.5,
+            "end": 659.5,
+            "text": " That's why I will say that you learn your foundation.  Learn C programming language and make it strong.  And I don't want to point out again and again.  But C programming language is extremely fast.  If you want to squeeze the performance more."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 659.5,
+            "end": 670.5,
+            "text": " And write better programs.  Which run fast and are reliable.  Then you can use C programming language.  That's why in the video game industry.  Where you need speed very well."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 670.5,
+            "end": 681.5,
+            "text": " And speed is very important.  There C and C++ are used.  We will learn this C programming course very systematically.  We will start from the foundation.  We will start from the bottom."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 681.5,
+            "end": 692.5,
+            "text": " From zero and then slowly we will advance things.  Like you learn any language.  First of all, you learn its alphabets.  And then you learn to make words.  Then you learn to make sentences."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 692.5,
+            "end": 700.5,
+            "text": " Learn to make sentences.  After that you learn to write paragraphs.  Then you see how good paragraphs are written.  Which we also call writing.  Such writing and all."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 700.5,
+            "end": 713.5,
+            "text": " Similarly, in programming, I will tell you first.  What are the keywords?  Special symbols, alphabets.  After that we will talk about constants, keywords, variables.  Then we will see how we can write instructions."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 713.5,
+            "end": 729.5,
+            "text": " How we can tell the computer what to do and how to do it.  And after that, how can we finally make its program.  That is, how can we compile it and make it executable.  And after that we will see how to improve our programming logic.  Like I told you such writing."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 729.5,
+            "end": 741.5,
+            "text": " Here such writing will be to improve our logic.  Execute things in the least time.  Making the program reliable.  Making the program easy to maintain.  So we are going to see a lot of aspects in this course."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 741.5,
+            "end": 753.5,
+            "text": " And we will see all these things step by step.  All these things are going to be beginner-friendly.  I will not jump directly on anything like this.  Guys, I am planning to make more such courses.  Like data structures algorithm."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 753.5,
+            "end": 765.5,
+            "text": " After C, I am planning to make C++ and other things.  So if you want to support this channel.  Then share this playlist below right now.  Share this video below right now.  I have given the playlist link in the description."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 765.5,
+            "end": 776.5,
+            "text": " What will happen with this?  That I will be able to bring more such courses for you.  So guys, I hope you liked this video.  Guys, don't miss the next video at all.  Because in that we will make our first program."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 776.5,
+            "end": 787.5,
+            "text": " And along with making our first program.  We will understand how we can install an IDE.  Inside our computer.  And no, I will not tell you any old IDE, Turbo C and all that.  I will not tell you useless things."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 787.5,
+            "end": 805.5,
+            "text": " I will prepare you for the next 5 to 10 years.  I will prepare you for the job market after 5 to 10 years.  I will teach you to use modern tools.  I will teach you to use modern compilers, IDE's and techniques.  This course will be taught with a modern approach."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 805.5,
+            "end": 816.5,
+            "text": " That's why I say that you subscribe right now.  And press the bell icon if you haven't pressed it yet.  Because such courses, videos are lost from the educational channel.  I don't want you to lose this channel.  And leave this course."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 816.5,
+            "end": 829.5,
+            "text": " So subscribe below and press the bell icon.  So that you can also become a proud member of this channel.  And this channel can be yours.  I hope you understood what I told you in this video.  What do you think about this video?"
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 829.5,
+            "end": 837.5,
+            "text": " Do tell me in the comment.  What did you understand?  And how excited are you?  Do tell me in the comment.  I am sitting here to read your comments."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 837.5,
+            "end": 856.5,
+            "text": " I am waiting impatiently.  So that's all for this video.  Thank you so much guys for watching this video.  And I will see you next time.  Thank you so much for watching this video."
+        },
+        {
+            "number": "2",
+            "title": "What_Is_Coding_C_Programming_Language_C",
+            "start": 856.5,
+            "end": 862.5,
+            "text": " And I will see you next time.  Thank you so much for watching this video.  And I will see you next time."
+        }
+    ],
+    "text": " Guys, through this video, you will understand the meaning of coding and the right reason for programming. Guys, what I am going to tell you in this video, I wish someone had told me 5-6 years ago. So, it would have been fun. My life would have changed a little. According to which I have learned to do programming, it would have changed a little. Guys, you do anything through the computer. You write in SQL, you write in Python, you write in anything. I have learned this tutorial here. But still I generally talk to you that in any language, if you write any code, then why is programming done? Can't we tell the computer to write the hello word? Do this, do that. Why can't we do this? I tell you this today. Guys, coding or programming in any language is a means of interaction between us and the computer. It is a means by which we tell the computer what we want to do. Just like I am using Hindi to express my feelings and explaining to you what C language is, why do we do programming, why do we do coding. Similarly, to tell the computer that you want to write the hello word on the screen or you want to record your audio or you want to watch a movie. To make such computer programs, you have to use a language. To interact with the computer, you have to use a thing, you have to use a programming language, you have to use a medium. This is the medium of coding, this is the medium of programming language, by which you tell your CPU what to do. Just like I am talking to you in Hindi, like I am telling you in Hindi or if you talk to someone in English, In the same way, we express our thoughts, understand each other's feelings. Similarly, to interact with the computer, you have to use a programming language. Guys, do you like these videos? If you like any of these videos and you want me to keep making such videos, then hit the like button below. Guys, a computer is a very dumb machine. Yes, you heard it right. A computer is a very dumb machine. And to explain it, to explain its CPU, which is also called the brain of the computer, the central processing unit. You must have heard it, if not, then I will tell you. The instructions are executed there in the CPU, which is the brain of the computer. So the CPU needs the exact language that is understood by it. If you send it instructions that copy this, copy that, it will copy it. It needs the exact things in its language that how to do what. And if you say in Hindi that print the hello world, do this, do that, then it will not understand at all. This is the problem of the computer. That's why I called the computer a dumb machine. Unfortunately, this language that the CPU understands, this is the language of zeros and ones. We can't say this. If we can say it, it will be very difficult to get us to do small things in our computer. So what is the solution to this? Its solution is simple. For this, you will have to go up a level of abstraction. I will explain to you what I mean. Guys, any computer system has abstraction layers in it. That is, the CPU language that understands, some other thing feeds it that language and it reacts accordingly. The same layer of abstraction comes in your mouse and keyboard. As soon as you press the button on your keyboard, it helps in traveling the instructions. And from there, your instruction was in the language of the CPU, it reached the CPU. Similarly, if you make any program, then you want to tell the CPU what you want to do. Which program do you want to launch? What do you want to do? Where do you want to copy which file? There are many aspects in programming and we will learn all those things in the tutorial series. Basically, you just understand this now. Don't be confused at all. The computer, the CPU is a dumb machine. We write programming language to make its language. That is, the programming language we write is compiled and converted into machine language. Which the CPU finally understands. And if we do this language in the natural language, then it will not be possible at all. Execute the instructions for the CPU. Now I know that you are beginners, you are starting programming. I told you all these things just to make you understand. Now, in general, you just understand that we cannot talk directly to the computer. We cannot talk to it in English, Hindi, Punjabi, Urdu. We need a programming language with which we can interact. The programming language, just like you have to learn French, German, this kind of language. Similarly, you will have to learn this language too. And this course is for this reason that I am going to explain this programming language to you in this course. Here you do not get confused, you do not understand that I told you that the computer does not understand the natural language. So you must be thinking that how do the virtual assistants work? So guys, these virtual assistants are a program in themselves. Which someone has written through a programming language. Like Siri is yours and Microsoft's code is to come. Whatever you say, it is a computer program. So this natural language processing also needs programming. No technology has ever been made that you say something and understand the CPU directly and execute the instructions. Like you say I need a website in which this is this, do this, click this, click this, click this, click this. And automatically 100% 30 codes are generated. There is no such technology available in today's date. You will have to do programming. A human intervention will always be required. That's why the demand for programming is increasing. As new systems are coming in the market, it is not that programming is increasing. AI machine learning has not yet reached that point. That you replace people, replace computer programmers. And the demand for language like C programming is increasing. According to that, we will see the jobs of C programming increasing in the market. Guys, C's history has nothing to do with C's concept. But still C's history is very interesting. I would like to tell you that C programming language was made by Dennis Ritchie in AT&T Bell Labs in 1972. AT&T Bell Labs means American Telephone and Telegraph which is located in USA. There Dennis Ritchie had established C programming. It is not that C programming is the first programming language. Many programming languages have come before C programming like B, BCPL. But the thing was that people enjoyed C programming without any advertisement, promotion or investment. C programming caught up so fast that it became the first choice of programmers. If I talk about the languages that came before C, then there are ALGOL, BCPL, BEAT. Then came the traditional C in 1972. Dennis Ritchie made the first version of C. And people enjoyed it so much that it became the first language. The programming that we do today is very different from the programming that people used to do earlier. Today we have IDE, fastest computers, we can do programming very well. But in the old days, when people used to do programming, they did not have a good environment. And programming was not as easy for them as it is for us today. That's why Dennis Ritchie is considered a genius. Dennis Ritchie expired on October 12, 2011. He gave a new shape to programming and he is worthy of being called a programming genius. Dennis Ritchie added many good features to C programming. Memory management, portability, mid-level, structured, recursion, pointers. He made all these things so easy that people started using C. C was also machine independent. You can compile it for any machine and it will be executed in that machine. I just wanted to tell you why C came into existence. Why did we have to make C? Why did Dennis Ritchie make C? Why did people adopt C? We have seen many examples in the software industry. Where nothing good can be done. And everyone came there. I want to give you an example. Earlier Orkut used to run a social networking platform. And today everyone has come to Facebook. And Orkut was left behind by Facebook. Similarly, there are many examples like browser, Google Chrome, better. So people left the Internet Explorer. We have many more examples. So you understand why people adopted C. Why do people not adopt a simple, easy to use language? In today's world, where tools and technology come and go day by day. Today, many companies are closed on a daily basis. And a language that has been around for 50 years. And now it is celebrating its 50th birthday. That language will have to be good. That's why it was liked by people for 50 years. I want to talk about a topic. People say that C has already been replaced by C++, C hash, Java, Python. Now C has no use. Now C is behind. So I will clear this doubt for you right now. See, the C programming language is still as powerful as it used to be. And its demand is increasing day by day. People will say that C++ is better than C. But I want to tell you that to learn C++. You will have to learn C concepts. And C++ is made through C. C has been made by moving forward. That's why its name is C++. And D has not been given. So the C++ made by Janis Taustrup. He made C++ by giving object-oriented features and some other new features in C. So if you think that you will learn C++ directly like this. Without learning C, I will tell you. It is not like that. If you learn C first, then learn C++. Then you will be able to become a good programmer. I am making these things from my experience. But I would like to tell you that the right way is that you learn C. Then go to C++. Because C has the basics. And then there are some advanced stuff in C++. Like object-oriented programming. Along with that, inheritance, polymorphism, classes, objects. So it will be difficult to understand all these things for a beginner. That's why I would say that a beginner should complete C. And believe me, if you are studying C. Then you are making your basic fundamentals strong. Once you understand the fundamentals of programming. After that, you can learn any language anytime. Because the basic thing should come to your mind. After that, you learn anything, how to learn. Once you know how the computer is working. How are all these things working. Variables, functions, conditionals. All these things are almost the same in every language. That's why I will say that you learn your foundation. Learn C programming language and make it strong. And I don't want to point out again and again. But C programming language is extremely fast. If you want to squeeze the performance more. And write better programs. Which run fast and are reliable. Then you can use C programming language. That's why in the video game industry. Where you need speed very well. And speed is very important. There C and C++ are used. We will learn this C programming course very systematically. We will start from the foundation. We will start from the bottom. From zero and then slowly we will advance things. Like you learn any language. First of all, you learn its alphabets. And then you learn to make words. Then you learn to make sentences. Learn to make sentences. After that you learn to write paragraphs. Then you see how good paragraphs are written. Which we also call writing. Such writing and all. Similarly, in programming, I will tell you first. What are the keywords? Special symbols, alphabets. After that we will talk about constants, keywords, variables. Then we will see how we can write instructions. How we can tell the computer what to do and how to do it. And after that, how can we finally make its program. That is, how can we compile it and make it executable. And after that we will see how to improve our programming logic. Like I told you such writing. Here such writing will be to improve our logic. Execute things in the least time. Making the program reliable. Making the program easy to maintain. So we are going to see a lot of aspects in this course. And we will see all these things step by step. All these things are going to be beginner-friendly. I will not jump directly on anything like this. Guys, I am planning to make more such courses. Like data structures algorithm. After C, I am planning to make C++ and other things. So if you want to support this channel. Then share this playlist below right now. Share this video below right now. I have given the playlist link in the description. What will happen with this? That I will be able to bring more such courses for you. So guys, I hope you liked this video. Guys, don't miss the next video at all. Because in that we will make our first program. And along with making our first program. We will understand how we can install an IDE. Inside our computer. And no, I will not tell you any old IDE, Turbo C and all that. I will not tell you useless things. I will prepare you for the next 5 to 10 years. I will prepare you for the job market after 5 to 10 years. I will teach you to use modern tools. I will teach you to use modern compilers, IDE's and techniques. This course will be taught with a modern approach. That's why I say that you subscribe right now. And press the bell icon if you haven't pressed it yet. Because such courses, videos are lost from the educational channel. I don't want you to lose this channel. And leave this course. So subscribe below and press the bell icon. So that you can also become a proud member of this channel. And this channel can be yours. I hope you understood what I told you in this video. What do you think about this video? Do tell me in the comment. What did you understand? And how excited are you? Do tell me in the comment. I am sitting here to read your comments. I am waiting impatiently. So that's all for this video. Thank you so much guys for watching this video. And I will see you next time. Thank you so much for watching this video. And I will see you next time. Thank you so much for watching this video. And I will see you next time."
+}

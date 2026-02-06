@@ -1,0 +1,1776 @@
+{
+    "chunks": [
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 0.0,
+            "end": 5.8,
+            "text": " Guys, through this video, you will understand the meaning of coding and the right reason for programming."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 8.8,
+            "end": 14.0,
+            "text": " Guys, what I am going to tell you in this video, I wish someone had told me 5-6 years ago."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 14.0,
+            "end": 17.0,
+            "text": " So, it would have been fun. My life would have changed a little."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 17.0,
+            "end": 21.0,
+            "text": " According to which I have learned to do programming, it would have changed a little."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 21.0,
+            "end": 26.5,
+            "text": " Guys, you do anything through the computer. You write in SQL, you write in Python, you write in anything."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 26.5,
+            "end": 35.5,
+            "text": " I have learned this tutorial here. But still I generally talk to you that in any language, if you write any code, then why is programming done?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 35.5,
+            "end": 41.5,
+            "text": " Can't we tell the computer to write the hello word? Do this, do that. Why can't we do this?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 41.5,
+            "end": 43.5,
+            "text": " I tell you this today."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 43.5,
+            "end": 50.5,
+            "text": " Guys, coding or programming in any language is a means of interaction between us and the computer."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 50.5,
+            "end": 54.5,
+            "text": " It is a means by which we tell the computer what we want to do."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 54.5,
+            "end": 63.5,
+            "text": " Just like I am using Hindi to express my feelings and explaining to you what C language is, why do we do programming, why do we do coding."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 63.5,
+            "end": 71.5,
+            "text": " Similarly, to tell the computer that you want to write the hello word on the screen or you want to record your audio or you want to watch a movie."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 71.5,
+            "end": 77.5,
+            "text": " To make such computer programs, you have to use a language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 77.5,
+            "end": 85.5,
+            "text": " To interact with the computer, you have to use a thing, you have to use a programming language, you have to use a medium."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 85.5,
+            "end": 92.5,
+            "text": " This is the medium of coding, this is the medium of programming language, by which you tell your CPU what to do."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 92.5,
+            "end": 99.5,
+            "text": " Just like I am talking to you in Hindi, like I am telling you in Hindi or if you talk to someone in English,"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 99.5,
+            "end": 104.5,
+            "text": " In the same way, we express our thoughts, understand each other's feelings."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 104.5,
+            "end": 110.5,
+            "text": " Similarly, to interact with the computer, you have to use a programming language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 110.5,
+            "end": 120.5,
+            "text": " Guys, do you like these videos? If you like any of these videos and you want me to keep making such videos, then hit the like button below."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 120.5,
+            "end": 123.5,
+            "text": " Guys, a computer is a very dumb machine."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 123.5,
+            "end": 127.5,
+            "text": " Yes, you heard it right. A computer is a very dumb machine."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 127.5,
+            "end": 133.5,
+            "text": " And to explain it, to explain its CPU, which is also called the brain of the computer, the central processing unit."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 133.5,
+            "end": 136.5,
+            "text": " You must have heard it, if not, then I will tell you."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 136.5,
+            "end": 141.5,
+            "text": " The instructions are executed there in the CPU, which is the brain of the computer."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 141.5,
+            "end": 147.5,
+            "text": " So the CPU needs the exact language that is understood by it."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 148.5,
+            "end": 153.5,
+            "text": " If you send it instructions that copy this, copy that, it will copy it."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 153.5,
+            "end": 159.5,
+            "text": " It needs the exact things in its language that how to do what."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 159.5,
+            "end": 164.5,
+            "text": " And if you say in Hindi that print the hello world, do this, do that, then it will not understand at all."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 164.5,
+            "end": 169.5,
+            "text": " This is the problem of the computer. That's why I called the computer a dumb machine."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 169.5,
+            "end": 173.5,
+            "text": " Unfortunately, this language that the CPU understands, this is the language of zeros and ones."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 173.5,
+            "end": 179.5,
+            "text": " We can't say this. If we can say it, it will be very difficult to get us to do small things in our computer."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 179.5,
+            "end": 182.5,
+            "text": " So what is the solution to this? Its solution is simple."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 182.5,
+            "end": 186.5,
+            "text": " For this, you will have to go up a level of abstraction."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 186.5,
+            "end": 188.5,
+            "text": " I will explain to you what I mean."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 188.5,
+            "end": 192.5,
+            "text": " Guys, any computer system has abstraction layers in it."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 192.5,
+            "end": 199.5,
+            "text": " That is, the CPU language that understands, some other thing feeds it that language and it reacts accordingly."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 199.5,
+            "end": 202.5,
+            "text": " The same layer of abstraction comes in your mouse and keyboard."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 202.5,
+            "end": 207.5,
+            "text": " As soon as you press the button on your keyboard, it helps in traveling the instructions."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 207.5,
+            "end": 212.5,
+            "text": " And from there, your instruction was in the language of the CPU, it reached the CPU."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 212.5,
+            "end": 219.5,
+            "text": " Similarly, if you make any program, then you want to tell the CPU what you want to do."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 219.5,
+            "end": 222.5,
+            "text": " Which program do you want to launch? What do you want to do?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 222.5,
+            "end": 224.5,
+            "text": " Where do you want to copy which file?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 224.5,
+            "end": 228.5,
+            "text": " There are many aspects in programming and we will learn all those things in the tutorial series."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 228.5,
+            "end": 230.5,
+            "text": " Basically, you just understand this now."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 230.5,
+            "end": 232.5,
+            "text": " Don't be confused at all."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 232.5,
+            "end": 235.5,
+            "text": " The computer, the CPU is a dumb machine."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 235.5,
+            "end": 239.5,
+            "text": " We write programming language to make its language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 239.5,
+            "end": 244.5,
+            "text": " That is, the programming language we write is compiled and converted into machine language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 244.5,
+            "end": 246.5,
+            "text": " Which the CPU finally understands."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 246.5,
+            "end": 251.5,
+            "text": " And if we do this language in the natural language, then it will not be possible at all."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 251.5,
+            "end": 253.5,
+            "text": " Execute the instructions for the CPU."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 253.5,
+            "end": 256.5,
+            "text": " Now I know that you are beginners, you are starting programming."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 256.5,
+            "end": 259.5,
+            "text": " I told you all these things just to make you understand."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 259.5,
+            "end": 265.5,
+            "text": " Now, in general, you just understand that we cannot talk directly to the computer."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 265.5,
+            "end": 269.5,
+            "text": " We cannot talk to it in English, Hindi, Punjabi, Urdu."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 269.5,
+            "end": 273.5,
+            "text": " We need a programming language with which we can interact."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 273.5,
+            "end": 277.5,
+            "text": " The programming language, just like you have to learn French, German, this kind of language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 277.5,
+            "end": 279.5,
+            "text": " Similarly, you will have to learn this language too."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 279.5,
+            "end": 285.5,
+            "text": " And this course is for this reason that I am going to explain this programming language to you in this course."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 285.5,
+            "end": 291.5,
+            "text": " Here you do not get confused, you do not understand that I told you that the computer does not understand the natural language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 291.5,
+            "end": 294.5,
+            "text": " So you must be thinking that how do the virtual assistants work?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 294.5,
+            "end": 297.5,
+            "text": " So guys, these virtual assistants are a program in themselves."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 297.5,
+            "end": 299.5,
+            "text": " Which someone has written through a programming language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 299.5,
+            "end": 303.5,
+            "text": " Like Siri is yours and Microsoft's code is to come."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 303.5,
+            "end": 306.5,
+            "text": " Whatever you say, it is a computer program."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 306.5,
+            "end": 309.5,
+            "text": " So this natural language processing also needs programming."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 309.5,
+            "end": 316.5,
+            "text": " No technology has ever been made that you say something and understand the CPU directly and execute the instructions."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 316.5,
+            "end": 322.5,
+            "text": " Like you say I need a website in which this is this, do this, click this, click this, click this, click this."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 322.5,
+            "end": 326.5,
+            "text": " And automatically 100% 30 codes are generated."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 326.5,
+            "end": 328.5,
+            "text": " There is no such technology available in today's date."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 328.5,
+            "end": 330.5,
+            "text": " You will have to do programming."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 330.5,
+            "end": 333.5,
+            "text": " A human intervention will always be required."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 333.5,
+            "end": 335.5,
+            "text": " That's why the demand for programming is increasing."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 336.5,
+            "end": 340.5,
+            "text": " As new systems are coming in the market, it is not that programming is increasing."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 340.5,
+            "end": 343.5,
+            "text": " AI machine learning has not yet reached that point."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 343.5,
+            "end": 347.5,
+            "text": " That you replace people, replace computer programmers."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 347.5,
+            "end": 350.5,
+            "text": " And the demand for language like C programming is increasing."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 350.5,
+            "end": 356.5,
+            "text": " According to that, we will see the jobs of C programming increasing in the market."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 356.5,
+            "end": 359.5,
+            "text": " Guys, C's history has nothing to do with C's concept."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 359.5,
+            "end": 362.5,
+            "text": " But still C's history is very interesting."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 362.5,
+            "end": 370.5,
+            "text": " I would like to tell you that C programming language was made by Dennis Ritchie in AT&T Bell Labs in 1972."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 370.5,
+            "end": 375.5,
+            "text": " AT&T Bell Labs means American Telephone and Telegraph which is located in USA."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 375.5,
+            "end": 378.5,
+            "text": " There Dennis Ritchie had established C programming."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 378.5,
+            "end": 381.5,
+            "text": " It is not that C programming is the first programming language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 381.5,
+            "end": 385.5,
+            "text": " Many programming languages have come before C programming like B, BCPL."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 385.5,
+            "end": 394.5,
+            "text": " But the thing was that people enjoyed C programming without any advertisement, promotion or investment."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 394.5,
+            "end": 401.5,
+            "text": " C programming caught up so fast that it became the first choice of programmers."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 401.5,
+            "end": 406.5,
+            "text": " If I talk about the languages that came before C, then there are ALGOL, BCPL, BEAT."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 406.5,
+            "end": 409.5,
+            "text": " Then came the traditional C in 1972."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 409.5,
+            "end": 412.5,
+            "text": " Dennis Ritchie made the first version of C."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 412.5,
+            "end": 418.5,
+            "text": " And people enjoyed it so much that it became the first language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 418.5,
+            "end": 424.5,
+            "text": " The programming that we do today is very different from the programming that people used to do earlier."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 424.5,
+            "end": 430.5,
+            "text": " Today we have IDE, fastest computers, we can do programming very well."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 430.5,
+            "end": 435.5,
+            "text": " But in the old days, when people used to do programming, they did not have a good environment."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 435.5,
+            "end": 440.5,
+            "text": " And programming was not as easy for them as it is for us today."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 440.5,
+            "end": 443.5,
+            "text": " That's why Dennis Ritchie is considered a genius."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 443.5,
+            "end": 447.5,
+            "text": " Dennis Ritchie expired on October 12, 2011."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 447.5,
+            "end": 453.5,
+            "text": " He gave a new shape to programming and he is worthy of being called a programming genius."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 453.5,
+            "end": 458.5,
+            "text": " Dennis Ritchie added many good features to C programming."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 458.5,
+            "end": 465.5,
+            "text": " Memory management, portability, mid-level, structured, recursion, pointers."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 465.5,
+            "end": 471.5,
+            "text": " He made all these things so easy that people started using C."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 471.5,
+            "end": 473.5,
+            "text": " C was also machine independent."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 473.5,
+            "end": 478.5,
+            "text": " You can compile it for any machine and it will be executed in that machine."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 478.5,
+            "end": 482.5,
+            "text": " I just wanted to tell you why C came into existence."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 482.5,
+            "end": 484.5,
+            "text": " Why did we have to make C?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 484.5,
+            "end": 486.5,
+            "text": " Why did Dennis Ritchie make C?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 486.5,
+            "end": 489.5,
+            "text": " Why did people adopt C?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 489.5,
+            "end": 492.5,
+            "text": " We have seen many examples in the software industry."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 492.5,
+            "end": 496.5,
+            "text": " Where nothing good can be done."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 496.5,
+            "end": 498.5,
+            "text": " And everyone came there."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 498.5,
+            "end": 499.5,
+            "text": " I want to give you an example."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 499.5,
+            "end": 502.5,
+            "text": " Earlier Orkut used to run a social networking platform."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 502.5,
+            "end": 505.5,
+            "text": " And today everyone has come to Facebook."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 505.5,
+            "end": 507.5,
+            "text": " And Orkut was left behind by Facebook."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 507.5,
+            "end": 510.5,
+            "text": " Similarly, there are many examples like browser, Google Chrome, better."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 510.5,
+            "end": 512.5,
+            "text": " So people left the Internet Explorer."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 512.5,
+            "end": 514.5,
+            "text": " We have many more examples."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 514.5,
+            "end": 517.5,
+            "text": " So you understand why people adopted C."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 517.5,
+            "end": 521.5,
+            "text": " Why do people not adopt a simple, easy to use language?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 521.5,
+            "end": 528.5,
+            "text": " In today's world, where tools and technology come and go day by day."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 528.5,
+            "end": 531.5,
+            "text": " Today, many companies are closed on a daily basis."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 531.5,
+            "end": 535.5,
+            "text": " And a language that has been around for 50 years."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 535.5,
+            "end": 538.5,
+            "text": " And now it is celebrating its 50th birthday."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 538.5,
+            "end": 540.5,
+            "text": " That language will have to be good."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 540.5,
+            "end": 542.5,
+            "text": " That's why it was liked by people for 50 years."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 542.5,
+            "end": 544.5,
+            "text": " I want to talk about a topic."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 544.5,
+            "end": 550.5,
+            "text": " People say that C has already been replaced by C++, C hash, Java, Python."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 550.5,
+            "end": 552.5,
+            "text": " Now C has no use."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 552.5,
+            "end": 553.5,
+            "text": " Now C is behind."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 553.5,
+            "end": 556.5,
+            "text": " So I will clear this doubt for you right now."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 556.5,
+            "end": 561.5,
+            "text": " See, the C programming language is still as powerful as it used to be."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 561.5,
+            "end": 563.5,
+            "text": " And its demand is increasing day by day."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 563.5,
+            "end": 566.5,
+            "text": " People will say that C++ is better than C."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 566.5,
+            "end": 569.5,
+            "text": " But I want to tell you that to learn C++."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 569.5,
+            "end": 571.5,
+            "text": " You will have to learn C concepts."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 571.5,
+            "end": 574.5,
+            "text": " And C++ is made through C."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 574.5,
+            "end": 576.5,
+            "text": " C has been made by moving forward."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 576.5,
+            "end": 578.5,
+            "text": " That's why its name is C++."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 578.5,
+            "end": 579.5,
+            "text": " And D has not been given."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 579.5,
+            "end": 582.5,
+            "text": " So the C++ made by Janis Taustrup."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 582.5,
+            "end": 588.5,
+            "text": " He made C++ by giving object-oriented features and some other new features in C."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 588.5,
+            "end": 591.5,
+            "text": " So if you think that you will learn C++ directly like this."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 591.5,
+            "end": 594.5,
+            "text": " Without learning C, I will tell you."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 594.5,
+            "end": 595.5,
+            "text": " It is not like that."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 595.5,
+            "end": 598.5,
+            "text": " If you learn C first, then learn C++."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 598.5,
+            "end": 600.5,
+            "text": " Then you will be able to become a good programmer."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 600.5,
+            "end": 602.5,
+            "text": " I am making these things from my experience."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 602.5,
+            "end": 605.5,
+            "text": " But I would like to tell you that the right way is that you learn C."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 605.5,
+            "end": 607.5,
+            "text": " Then go to C++."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 607.5,
+            "end": 608.5,
+            "text": " Because C has the basics."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 608.5,
+            "end": 610.5,
+            "text": " And then there are some advanced stuff in C++."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 610.5,
+            "end": 612.5,
+            "text": " Like object-oriented programming."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 612.5,
+            "end": 616.5,
+            "text": " Along with that, inheritance, polymorphism, classes, objects."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 616.5,
+            "end": 619.5,
+            "text": " So it will be difficult to understand all these things for a beginner."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 619.5,
+            "end": 622.5,
+            "text": " That's why I would say that a beginner should complete C."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 622.5,
+            "end": 624.5,
+            "text": " And believe me, if you are studying C."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 624.5,
+            "end": 627.5,
+            "text": " Then you are making your basic fundamentals strong."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 627.5,
+            "end": 630.5,
+            "text": " Once you understand the fundamentals of programming."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 630.5,
+            "end": 632.5,
+            "text": " After that, you can learn any language anytime."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 632.5,
+            "end": 635.5,
+            "text": " Because the basic thing should come to your mind."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 635.5,
+            "end": 638.5,
+            "text": " After that, you learn anything, how to learn."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 638.5,
+            "end": 641.5,
+            "text": " Once you know how the computer is working."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 641.5,
+            "end": 642.5,
+            "text": " How are all these things working."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 642.5,
+            "end": 644.5,
+            "text": " Variables, functions, conditionals."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 644.5,
+            "end": 647.5,
+            "text": " All these things are almost the same in every language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 647.5,
+            "end": 649.5,
+            "text": " That's why I will say that you learn your foundation."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 649.5,
+            "end": 651.5,
+            "text": " Learn C programming language and make it strong."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 651.5,
+            "end": 653.5,
+            "text": " And I don't want to point out again and again."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 653.5,
+            "end": 656.5,
+            "text": " But C programming language is extremely fast."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 656.5,
+            "end": 659.5,
+            "text": " If you want to squeeze the performance more."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 659.5,
+            "end": 661.5,
+            "text": " And write better programs."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 661.5,
+            "end": 663.5,
+            "text": " Which run fast and are reliable."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 663.5,
+            "end": 665.5,
+            "text": " Then you can use C programming language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 665.5,
+            "end": 667.5,
+            "text": " That's why in the video game industry."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 667.5,
+            "end": 670.5,
+            "text": " Where you need speed very well."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 670.5,
+            "end": 672.5,
+            "text": " And speed is very important."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 672.5,
+            "end": 675.5,
+            "text": " There C and C++ are used."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 675.5,
+            "end": 678.5,
+            "text": " We will learn this C programming course very systematically."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 678.5,
+            "end": 680.5,
+            "text": " We will start from the foundation."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 680.5,
+            "end": 681.5,
+            "text": " We will start from the bottom."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 681.5,
+            "end": 684.5,
+            "text": " From zero and then slowly we will advance things."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 684.5,
+            "end": 686.5,
+            "text": " Like you learn any language."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 686.5,
+            "end": 688.5,
+            "text": " First of all, you learn its alphabets."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 688.5,
+            "end": 690.5,
+            "text": " And then you learn to make words."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 690.5,
+            "end": 692.5,
+            "text": " Then you learn to make sentences."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 692.5,
+            "end": 693.5,
+            "text": " Learn to make sentences."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 693.5,
+            "end": 695.5,
+            "text": " After that you learn to write paragraphs."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 695.5,
+            "end": 697.5,
+            "text": " Then you see how good paragraphs are written."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 697.5,
+            "end": 699.5,
+            "text": " Which we also call writing."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 699.5,
+            "end": 700.5,
+            "text": " Such writing and all."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 700.5,
+            "end": 703.5,
+            "text": " Similarly, in programming, I will tell you first."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 703.5,
+            "end": 705.5,
+            "text": " What are the keywords?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 705.5,
+            "end": 706.5,
+            "text": " Special symbols, alphabets."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 706.5,
+            "end": 710.5,
+            "text": " After that we will talk about constants, keywords, variables."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 710.5,
+            "end": 713.5,
+            "text": " Then we will see how we can write instructions."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 713.5,
+            "end": 717.5,
+            "text": " How we can tell the computer what to do and how to do it."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 717.5,
+            "end": 720.5,
+            "text": " And after that, how can we finally make its program."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 720.5,
+            "end": 723.5,
+            "text": " That is, how can we compile it and make it executable."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 723.5,
+            "end": 727.5,
+            "text": " And after that we will see how to improve our programming logic."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 727.5,
+            "end": 729.5,
+            "text": " Like I told you such writing."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 729.5,
+            "end": 732.5,
+            "text": " Here such writing will be to improve our logic."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 732.5,
+            "end": 734.5,
+            "text": " Execute things in the least time."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 734.5,
+            "end": 736.5,
+            "text": " Making the program reliable."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 736.5,
+            "end": 738.5,
+            "text": " Making the program easy to maintain."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 738.5,
+            "end": 741.5,
+            "text": " So we are going to see a lot of aspects in this course."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 741.5,
+            "end": 743.5,
+            "text": " And we will see all these things step by step."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 743.5,
+            "end": 745.5,
+            "text": " All these things are going to be beginner-friendly."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 745.5,
+            "end": 748.5,
+            "text": " I will not jump directly on anything like this."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 748.5,
+            "end": 751.5,
+            "text": " Guys, I am planning to make more such courses."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 751.5,
+            "end": 753.5,
+            "text": " Like data structures algorithm."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 753.5,
+            "end": 757.5,
+            "text": " After C, I am planning to make C++ and other things."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 757.5,
+            "end": 759.5,
+            "text": " So if you want to support this channel."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 759.5,
+            "end": 761.5,
+            "text": " Then share this playlist below right now."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 761.5,
+            "end": 763.5,
+            "text": " Share this video below right now."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 763.5,
+            "end": 765.5,
+            "text": " I have given the playlist link in the description."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 765.5,
+            "end": 766.5,
+            "text": " What will happen with this?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 766.5,
+            "end": 769.5,
+            "text": " That I will be able to bring more such courses for you."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 769.5,
+            "end": 772.5,
+            "text": " So guys, I hope you liked this video."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 772.5,
+            "end": 774.5,
+            "text": " Guys, don't miss the next video at all."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 774.5,
+            "end": 776.5,
+            "text": " Because in that we will make our first program."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 776.5,
+            "end": 778.5,
+            "text": " And along with making our first program."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 778.5,
+            "end": 781.5,
+            "text": " We will understand how we can install an IDE."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 781.5,
+            "end": 782.5,
+            "text": " Inside our computer."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 782.5,
+            "end": 786.5,
+            "text": " And no, I will not tell you any old IDE, Turbo C and all that."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 786.5,
+            "end": 787.5,
+            "text": " I will not tell you useless things."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 787.5,
+            "end": 790.5,
+            "text": " I will prepare you for the next 5 to 10 years."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 790.5,
+            "end": 794.5,
+            "text": " I will prepare you for the job market after 5 to 10 years."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 794.5,
+            "end": 796.5,
+            "text": " I will teach you to use modern tools."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 797.5,
+            "end": 802.5,
+            "text": " I will teach you to use modern compilers, IDE's and techniques."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 802.5,
+            "end": 805.5,
+            "text": " This course will be taught with a modern approach."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 805.5,
+            "end": 807.5,
+            "text": " That's why I say that you subscribe right now."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 807.5,
+            "end": 809.5,
+            "text": " And press the bell icon if you haven't pressed it yet."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 809.5,
+            "end": 813.5,
+            "text": " Because such courses, videos are lost from the educational channel."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 813.5,
+            "end": 815.5,
+            "text": " I don't want you to lose this channel."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 815.5,
+            "end": 816.5,
+            "text": " And leave this course."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 816.5,
+            "end": 819.5,
+            "text": " So subscribe below and press the bell icon."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 819.5,
+            "end": 822.5,
+            "text": " So that you can also become a proud member of this channel."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 822.5,
+            "end": 824.5,
+            "text": " And this channel can be yours."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 824.5,
+            "end": 827.5,
+            "text": " I hope you understood what I told you in this video."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 827.5,
+            "end": 829.5,
+            "text": " What do you think about this video?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 829.5,
+            "end": 830.5,
+            "text": " Do tell me in the comment."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 830.5,
+            "end": 832.5,
+            "text": " What did you understand?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 832.5,
+            "end": 833.5,
+            "text": " And how excited are you?"
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 833.5,
+            "end": 834.5,
+            "text": " Do tell me in the comment."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 834.5,
+            "end": 837.5,
+            "text": " I am sitting here to read your comments."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 837.5,
+            "end": 838.5,
+            "text": " I am waiting impatiently."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 838.5,
+            "end": 840.5,
+            "text": " So that's all for this video."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 840.5,
+            "end": 842.5,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 842.5,
+            "end": 844.5,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 854.5,
+            "end": 856.5,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 856.5,
+            "end": 858.5,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 858.5,
+            "end": 860.5,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "2",
+            "tittle": "What_Is_Coding_C_Programming_Language_C",
+            "start": 860.5,
+            "end": 862.5,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " Guys, through this video, you will understand the meaning of coding and the right reason for programming. Guys, what I am going to tell you in this video, I wish someone had told me 5-6 years ago. So, it would have been fun. My life would have changed a little. According to which I have learned to do programming, it would have changed a little. Guys, you do anything through the computer. You write in SQL, you write in Python, you write in anything. I have learned this tutorial here. But still I generally talk to you that in any language, if you write any code, then why is programming done? Can't we tell the computer to write the hello word? Do this, do that. Why can't we do this? I tell you this today. Guys, coding or programming in any language is a means of interaction between us and the computer. It is a means by which we tell the computer what we want to do. Just like I am using Hindi to express my feelings and explaining to you what C language is, why do we do programming, why do we do coding. Similarly, to tell the computer that you want to write the hello word on the screen or you want to record your audio or you want to watch a movie. To make such computer programs, you have to use a language. To interact with the computer, you have to use a thing, you have to use a programming language, you have to use a medium. This is the medium of coding, this is the medium of programming language, by which you tell your CPU what to do. Just like I am talking to you in Hindi, like I am telling you in Hindi or if you talk to someone in English, In the same way, we express our thoughts, understand each other's feelings. Similarly, to interact with the computer, you have to use a programming language. Guys, do you like these videos? If you like any of these videos and you want me to keep making such videos, then hit the like button below. Guys, a computer is a very dumb machine. Yes, you heard it right. A computer is a very dumb machine. And to explain it, to explain its CPU, which is also called the brain of the computer, the central processing unit. You must have heard it, if not, then I will tell you. The instructions are executed there in the CPU, which is the brain of the computer. So the CPU needs the exact language that is understood by it. If you send it instructions that copy this, copy that, it will copy it. It needs the exact things in its language that how to do what. And if you say in Hindi that print the hello world, do this, do that, then it will not understand at all. This is the problem of the computer. That's why I called the computer a dumb machine. Unfortunately, this language that the CPU understands, this is the language of zeros and ones. We can't say this. If we can say it, it will be very difficult to get us to do small things in our computer. So what is the solution to this? Its solution is simple. For this, you will have to go up a level of abstraction. I will explain to you what I mean. Guys, any computer system has abstraction layers in it. That is, the CPU language that understands, some other thing feeds it that language and it reacts accordingly. The same layer of abstraction comes in your mouse and keyboard. As soon as you press the button on your keyboard, it helps in traveling the instructions. And from there, your instruction was in the language of the CPU, it reached the CPU. Similarly, if you make any program, then you want to tell the CPU what you want to do. Which program do you want to launch? What do you want to do? Where do you want to copy which file? There are many aspects in programming and we will learn all those things in the tutorial series. Basically, you just understand this now. Don't be confused at all. The computer, the CPU is a dumb machine. We write programming language to make its language. That is, the programming language we write is compiled and converted into machine language. Which the CPU finally understands. And if we do this language in the natural language, then it will not be possible at all. Execute the instructions for the CPU. Now I know that you are beginners, you are starting programming. I told you all these things just to make you understand. Now, in general, you just understand that we cannot talk directly to the computer. We cannot talk to it in English, Hindi, Punjabi, Urdu. We need a programming language with which we can interact. The programming language, just like you have to learn French, German, this kind of language. Similarly, you will have to learn this language too. And this course is for this reason that I am going to explain this programming language to you in this course. Here you do not get confused, you do not understand that I told you that the computer does not understand the natural language. So you must be thinking that how do the virtual assistants work? So guys, these virtual assistants are a program in themselves. Which someone has written through a programming language. Like Siri is yours and Microsoft's code is to come. Whatever you say, it is a computer program. So this natural language processing also needs programming. No technology has ever been made that you say something and understand the CPU directly and execute the instructions. Like you say I need a website in which this is this, do this, click this, click this, click this, click this. And automatically 100% 30 codes are generated. There is no such technology available in today's date. You will have to do programming. A human intervention will always be required. That's why the demand for programming is increasing. As new systems are coming in the market, it is not that programming is increasing. AI machine learning has not yet reached that point. That you replace people, replace computer programmers. And the demand for language like C programming is increasing. According to that, we will see the jobs of C programming increasing in the market. Guys, C's history has nothing to do with C's concept. But still C's history is very interesting. I would like to tell you that C programming language was made by Dennis Ritchie in AT&T Bell Labs in 1972. AT&T Bell Labs means American Telephone and Telegraph which is located in USA. There Dennis Ritchie had established C programming. It is not that C programming is the first programming language. Many programming languages have come before C programming like B, BCPL. But the thing was that people enjoyed C programming without any advertisement, promotion or investment. C programming caught up so fast that it became the first choice of programmers. If I talk about the languages that came before C, then there are ALGOL, BCPL, BEAT. Then came the traditional C in 1972. Dennis Ritchie made the first version of C. And people enjoyed it so much that it became the first language. The programming that we do today is very different from the programming that people used to do earlier. Today we have IDE, fastest computers, we can do programming very well. But in the old days, when people used to do programming, they did not have a good environment. And programming was not as easy for them as it is for us today. That's why Dennis Ritchie is considered a genius. Dennis Ritchie expired on October 12, 2011. He gave a new shape to programming and he is worthy of being called a programming genius. Dennis Ritchie added many good features to C programming. Memory management, portability, mid-level, structured, recursion, pointers. He made all these things so easy that people started using C. C was also machine independent. You can compile it for any machine and it will be executed in that machine. I just wanted to tell you why C came into existence. Why did we have to make C? Why did Dennis Ritchie make C? Why did people adopt C? We have seen many examples in the software industry. Where nothing good can be done. And everyone came there. I want to give you an example. Earlier Orkut used to run a social networking platform. And today everyone has come to Facebook. And Orkut was left behind by Facebook. Similarly, there are many examples like browser, Google Chrome, better. So people left the Internet Explorer. We have many more examples. So you understand why people adopted C. Why do people not adopt a simple, easy to use language? In today's world, where tools and technology come and go day by day. Today, many companies are closed on a daily basis. And a language that has been around for 50 years. And now it is celebrating its 50th birthday. That language will have to be good. That's why it was liked by people for 50 years. I want to talk about a topic. People say that C has already been replaced by C++, C hash, Java, Python. Now C has no use. Now C is behind. So I will clear this doubt for you right now. See, the C programming language is still as powerful as it used to be. And its demand is increasing day by day. People will say that C++ is better than C. But I want to tell you that to learn C++. You will have to learn C concepts. And C++ is made through C. C has been made by moving forward. That's why its name is C++. And D has not been given. So the C++ made by Janis Taustrup. He made C++ by giving object-oriented features and some other new features in C. So if you think that you will learn C++ directly like this. Without learning C, I will tell you. It is not like that. If you learn C first, then learn C++. Then you will be able to become a good programmer. I am making these things from my experience. But I would like to tell you that the right way is that you learn C. Then go to C++. Because C has the basics. And then there are some advanced stuff in C++. Like object-oriented programming. Along with that, inheritance, polymorphism, classes, objects. So it will be difficult to understand all these things for a beginner. That's why I would say that a beginner should complete C. And believe me, if you are studying C. Then you are making your basic fundamentals strong. Once you understand the fundamentals of programming. After that, you can learn any language anytime. Because the basic thing should come to your mind. After that, you learn anything, how to learn. Once you know how the computer is working. How are all these things working. Variables, functions, conditionals. All these things are almost the same in every language. That's why I will say that you learn your foundation. Learn C programming language and make it strong. And I don't want to point out again and again. But C programming language is extremely fast. If you want to squeeze the performance more. And write better programs. Which run fast and are reliable. Then you can use C programming language. That's why in the video game industry. Where you need speed very well. And speed is very important. There C and C++ are used. We will learn this C programming course very systematically. We will start from the foundation. We will start from the bottom. From zero and then slowly we will advance things. Like you learn any language. First of all, you learn its alphabets. And then you learn to make words. Then you learn to make sentences. Learn to make sentences. After that you learn to write paragraphs. Then you see how good paragraphs are written. Which we also call writing. Such writing and all. Similarly, in programming, I will tell you first. What are the keywords? Special symbols, alphabets. After that we will talk about constants, keywords, variables. Then we will see how we can write instructions. How we can tell the computer what to do and how to do it. And after that, how can we finally make its program. That is, how can we compile it and make it executable. And after that we will see how to improve our programming logic. Like I told you such writing. Here such writing will be to improve our logic. Execute things in the least time. Making the program reliable. Making the program easy to maintain. So we are going to see a lot of aspects in this course. And we will see all these things step by step. All these things are going to be beginner-friendly. I will not jump directly on anything like this. Guys, I am planning to make more such courses. Like data structures algorithm. After C, I am planning to make C++ and other things. So if you want to support this channel. Then share this playlist below right now. Share this video below right now. I have given the playlist link in the description. What will happen with this? That I will be able to bring more such courses for you. So guys, I hope you liked this video. Guys, don't miss the next video at all. Because in that we will make our first program. And along with making our first program. We will understand how we can install an IDE. Inside our computer. And no, I will not tell you any old IDE, Turbo C and all that. I will not tell you useless things. I will prepare you for the next 5 to 10 years. I will prepare you for the job market after 5 to 10 years. I will teach you to use modern tools. I will teach you to use modern compilers, IDE's and techniques. This course will be taught with a modern approach. That's why I say that you subscribe right now. And press the bell icon if you haven't pressed it yet. Because such courses, videos are lost from the educational channel. I don't want you to lose this channel. And leave this course. So subscribe below and press the bell icon. So that you can also become a proud member of this channel. And this channel can be yours. I hope you understood what I told you in this video. What do you think about this video? Do tell me in the comment. What did you understand? And how excited are you? Do tell me in the comment. I am sitting here to read your comments. I am waiting impatiently. So that's all for this video. Thank you so much guys for watching this video. And I will see you next time. Thank you so much for watching this video. And I will see you next time. Thank you so much for watching this video. And I will see you next time."
+}

@@ -1,0 +1,1559 @@
+{
+    "chunks": [
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 0.0,
+            "end": 4.2,
+            "text": " After watching this course, you will become the champion of C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 7.2,
+            "end": 11.0,
+            "text": " Hi, guys, welcome to the C programming series."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 11.0,
+            "end": 14.0,
+            "text": " I, Harry, will be your instructor during this course."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 14.0,
+            "end": 18.8,
+            "text": " This course of C programming tutorials will be released on YouTube for free."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 18.8,
+            "end": 24.6,
+            "text": " This course is for all those people who want to learn C programming from zero to pro level."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 24.6,
+            "end": 28.2,
+            "text": " Or it is possible that you have started computer programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 28.2,
+            "end": 32.6,
+            "text": " This course is also for those people who have recently started computer programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 32.6,
+            "end": 37.8,
+            "text": " And they are exploring more about what is computer programming, how to learn it,"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 37.8,
+            "end": 41.0,
+            "text": " and how to write good and efficient programs."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 41.0,
+            "end": 43.6,
+            "text": " C is a very old programming language."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 43.6,
+            "end": 49.2,
+            "text": " In this video, I will tell you why you should learn C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 49.2,
+            "end": 53.6,
+            "text": " Why is it as important in today's time as it used to be a long time ago?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 53.6,
+            "end": 58.0,
+            "text": " And in fact, I will say that its importance is increasing in today's time."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 58.0,
+            "end": 62.0,
+            "text": " Why is it so? And why should you learn C programming?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 62.0,
+            "end": 66.4,
+            "text": " In this video, we will learn how to do C programming in the modern era."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 66.4,
+            "end": 71.2,
+            "text": " What kind of techniques should we learn in today's time to learn C programming?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 71.2,
+            "end": 74.4,
+            "text": " How important is C programming in the job market?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 74.4,
+            "end": 78.0,
+            "text": " How can we dominate the job market with C programming?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 78.0,
+            "end": 81.6,
+            "text": " And how is this course going to be different from other courses?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 81.6,
+            "end": 84.2,
+            "text": " I am going to give you all these details in this video."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 84.2,
+            "end": 89.2,
+            "text": " Guys, I made a Learn C in 1 video on which you got countless comments."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 89.2,
+            "end": 90.8,
+            "text": " You said that it was fun."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 90.8,
+            "end": 94.60000000000001,
+            "text": " There were many people who said that they didn't like C at all."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 94.60000000000001,
+            "end": 98.2,
+            "text": " And after watching that video, they said that they are interested in C."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 98.2,
+            "end": 100.2,
+            "text": " I want to thank all those people."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 100.2,
+            "end": 105.2,
+            "text": " And keeping their requests in mind, I have brought this course in front of you today."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 105.2,
+            "end": 110.80000000000001,
+            "text": " I got countless comments in my Learn C in 1 video that I want a full tutorial."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 110.80000000000001,
+            "end": 112.60000000000001,
+            "text": " So today, the full tutorial has arrived."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 112.6,
+            "end": 115.19999999999999,
+            "text": " And I was working on this tutorial for a long time."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 115.19999999999999,
+            "end": 117.8,
+            "text": " And finally, I am releasing its first video today."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 117.8,
+            "end": 124.19999999999999,
+            "text": " Guys, you told me in the comment section that most of the C programming courses are very high priced."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 124.19999999999999,
+            "end": 128.6,
+            "text": " And after buying them, you don't even know whether you will understand it or not."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 128.6,
+            "end": 133.6,
+            "text": " I have brought this C programming course for you so that it reaches as many people as possible."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 133.6,
+            "end": 140.2,
+            "text": " And most of the people can use C programming with good IDE and good practices in today's time."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 140.2,
+            "end": 148.79999999999998,
+            "text": " I fully agree with you that there is no guarantee that you will understand C programming even after paying."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 148.79999999999998,
+            "end": 155.79999999999998,
+            "text": " To support and appreciate this free initiative of mine, I want you all to leave a like on this video."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 155.79999999999998,
+            "end": 158.2,
+            "text": " Liking my motivation increases a lot."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 158.2,
+            "end": 162.79999999999998,
+            "text": " In this video, I will not bore you by telling you more theory and unnecessary details."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 162.79999999999998,
+            "end": 166.2,
+            "text": " I will not tell you that bookish language that you see in all the books."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 166.2,
+            "end": 168.79999999999998,
+            "text": " I want to make this course unique and different."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 168.8,
+            "end": 173.8,
+            "text": " I want you to be able to write simple programs directly by watching it."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 173.8,
+            "end": 175.8,
+            "text": " And after that, it will depend on your practice."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 175.8,
+            "end": 179.8,
+            "text": " Where do you take your C programming level?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 179.8,
+            "end": 183.8,
+            "text": " In most of the part, I will take you directly to coding."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 183.8,
+            "end": 187.8,
+            "text": " I will show you how to achieve something by writing a direct code."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 187.8,
+            "end": 191.8,
+            "text": " This point will make this course different from the other courses."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 191.8,
+            "end": 193.8,
+            "text": " Here I will break down everything."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 193.8,
+            "end": 195.8,
+            "text": " I hope you have seen my first course."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 195.8,
+            "end": 202.8,
+            "text": " All the people who have seen my old course or are watching my course will know what I am talking about."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 202.8,
+            "end": 205.8,
+            "text": " Guys, I have not been able to upload videos continuously for a long time."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 205.8,
+            "end": 209.8,
+            "text": " The reason for that was that I was working on a series of C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 209.8,
+            "end": 215.8,
+            "text": " Before making this course of C programming, I have had discussions with many top-level C programmers."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 215.8,
+            "end": 221.8,
+            "text": " In which I talked to IIT professors, software engineers of the industry, and lead software engineers."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 221.8,
+            "end": 225.8,
+            "text": " And I want to thank all those people before starting this course."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 225.8,
+            "end": 231.8,
+            "text": " Thank you very much to all the people who gave me a good consultation before making this course."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 231.8,
+            "end": 237.8,
+            "text": " To join this course of C programming, write your name in the comment section below."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 237.8,
+            "end": 240.8,
+            "text": " I am going to make a list of seriously official students this time."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 240.8,
+            "end": 243.8,
+            "text": " And your name will not be included in that list if you have not commented."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 243.8,
+            "end": 247.8,
+            "text": " That's why I want you to comment your name below right now."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 247.8,
+            "end": 251.8,
+            "text": " So that you can become an official part of this C programming course."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 251.8,
+            "end": 259.8,
+            "text": " If you learn any programming language in today's date, you will ensure that it remains stable for at least 5 years."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 259.8,
+            "end": 264.8,
+            "text": " And in usage stats, it should be in its position top for at least 5 years."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 264.8,
+            "end": 268.8,
+            "text": " Now let's understand why you should learn C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 268.8,
+            "end": 272.8,
+            "text": " In a few years, C programming will now make its 50th birthday."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 272.8,
+            "end": 277.8,
+            "text": " This is a language called Janding Prologue and PLM, which you may not have heard of."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 277.8,
+            "end": 284.8,
+            "text": " C programming has earned so much name in 50 years and made its place in the hearts of so many programmers."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 284.8,
+            "end": 286.8,
+            "text": " That you can't even think of it."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 286.8,
+            "end": 289.8,
+            "text": " And left behind languages like PLM and Prologue."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 289.8,
+            "end": 294.8,
+            "text": " C programming is going to gain more popularity in the next 5 to 10 years."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 294.8,
+            "end": 296.8,
+            "text": " And its popularity is increasing with time."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 296.8,
+            "end": 301.8,
+            "text": " And seeing all this, it seems that the scope of C programming will never end in the future."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 301.8,
+            "end": 307.8,
+            "text": " In any kind of developer survey of every year, C programming is always among the top 10 programming languages."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 307.8,
+            "end": 312.8,
+            "text": " C programming is one of the most popular skills in the software market."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 312.8,
+            "end": 314.8,
+            "text": " It is one of the most demanded skills."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 314.8,
+            "end": 320.8,
+            "text": " And if you know C programming, then your chances of getting hired are ten times higher."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 320.8,
+            "end": 324.8,
+            "text": " The reason for this is that C is fast, popular and easy to use."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 324.8,
+            "end": 325.8,
+            "text": " Yes, you heard it right."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 325.8,
+            "end": 327.8,
+            "text": " C is very easy to use."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 327.8,
+            "end": 335.8,
+            "text": " If you keep some constructs in mind and use them, learn to write good code, C is very powerful."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 335.8,
+            "end": 338.8,
+            "text": " Once you understand how things work."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 338.8,
+            "end": 340.8,
+            "text": " Now let's talk about why C is so fast."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 340.8,
+            "end": 345.8,
+            "text": " C is so fast because C has a lot of control in the hands of the programmer."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 345.8,
+            "end": 347.8,
+            "text": " The programmer can manage his own memory."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 347.8,
+            "end": 354.8,
+            "text": " The programmer has so much control that if he plans his logic well, plans his algorithm."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 354.8,
+            "end": 358.8,
+            "text": " Then he can get as close to the machine level code as possible."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 358.8,
+            "end": 362.8,
+            "text": " Because of which you can write the fastest code in C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 362.8,
+            "end": 367.8,
+            "text": " It is possible that if you implement the same logic in Python, then it will not be fast."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 367.8,
+            "end": 371.8,
+            "text": " That's why whenever you need speed, C programming is used."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 371.8,
+            "end": 375.8,
+            "text": " Whenever you want to keep the latency as low as possible, C programming is used."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 375.8,
+            "end": 380.8,
+            "text": " Whenever you want to make something like a game engine in which you expect action as soon as you press a button."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 380.8,
+            "end": 383.8,
+            "text": " C programming is very popular there."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 383.8,
+            "end": 387.8,
+            "text": " And a language like C programming works like a messiah at such times."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 387.8,
+            "end": 391.8,
+            "text": " Now let's talk about who has used C and who uses it."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 391.8,
+            "end": 394.8,
+            "text": " What kind of things are written in C."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 394.8,
+            "end": 396.8,
+            "text": " First of all, I would like to talk about Linux Operating System."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 396.8,
+            "end": 399.8,
+            "text": " You must have heard the name of Linux Operating System."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 399.8,
+            "end": 405.8,
+            "text": " If you have been programming for some time, like Ubuntu, Red Hat, all these are Linux distributions."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 405.8,
+            "end": 412.8,
+            "text": " Linus Torvalds had made Linux and he wrote most of the part of Linux in C programming language."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 412.8,
+            "end": 418.8,
+            "text": " C programming language is such a popular programming language that a database like MySQL is written in C."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 418.8,
+            "end": 422.8,
+            "text": " And MySQL database is such a thing that everyone uses."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 422.8,
+            "end": 427.8,
+            "text": " Today, MySQL runs in many production databases and servers."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 427.8,
+            "end": 430.8,
+            "text": " So you can understand how popular C programming is."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 430.8,
+            "end": 436.8,
+            "text": " Along with that, Python's C Python is written in C programming language."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 436.8,
+            "end": 441.8,
+            "text": " Along with that, Ruby programming language and Perl programming language, most of the parts of it are written in C."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 441.8,
+            "end": 446.8,
+            "text": " Along with that, Java's first compiler was written in C programming language."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 446.8,
+            "end": 459.8,
+            "text": " And you will be surprised to know that most of the operating systems you are using, whether it is Mac, Linux, or Windows, most of the parts are written in C programming language."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 459.8,
+            "end": 460.8,
+            "text": " What is the reason for all this?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 460.8,
+            "end": 465.8,
+            "text": " The reason for all this is that C is the lowest level portable language."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 466.8,
+            "end": 473.8,
+            "text": " It means that C is the lowest level language in which you have so much control that you can reach the machine code."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 473.8,
+            "end": 476.8,
+            "text": " If I talk about the low level from C, then it is assembly language."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 476.8,
+            "end": 479.8,
+            "text": " But it becomes very difficult to code in assembly language."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 479.8,
+            "end": 486.8,
+            "text": " Now if you don't understand what assembly language is, what are CPU instructions, what are CPU cycles,"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 486.8,
+            "end": 490.8,
+            "text": " then I will tell you to wait a little and learn C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 490.8,
+            "end": 497.8,
+            "text": " Give your full focus to making programs and don't get into this part that how does the compiler work, how do all these things happen."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 497.8,
+            "end": 503.8,
+            "text": " I will say that until you succeed in writing a basic level program, don't get into all these things."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 503.8,
+            "end": 507.8,
+            "text": " And yes, all these things are also important and we will see in the coming videos."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 507.8,
+            "end": 509.8,
+            "text": " We will also touch on all these things a little bit."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 509.8,
+            "end": 515.8,
+            "text": " But I want to make you a champion in C programming with the help of this tutorial series."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 515.8,
+            "end": 520.8,
+            "text": " So as I told you that C programming language is the lowest level portable language."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 520.8,
+            "end": 526.8,
+            "text": " This is a language with which you can get the closest to the CPU instructions."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 526.8,
+            "end": 529.8,
+            "text": " Because of which it runs very fast."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 529.8,
+            "end": 535.8,
+            "text": " Obviously, now what happens is that when we do programming in a language like Python, it is a little easy."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 535.8,
+            "end": 540.8,
+            "text": " So if the syntax of a language is very easy, then it is compromised in speed."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 540.8,
+            "end": 545.8,
+            "text": " But what is in C, its syntax is also easy compared to the speed it provides."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 545.8,
+            "end": 555.8,
+            "text": " And that's why C programming language is written in C programming in libraries like NumPy, Scikit-learn, and Skypy."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 555.8,
+            "end": 558.8,
+            "text": " And its Python distribution has been made."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 558.8,
+            "end": 562.8,
+            "text": " Then Python programmers can use it to run the code of C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 562.8,
+            "end": 564.8,
+            "text": " With which their code will run fast."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 564.8,
+            "end": 569.8,
+            "text": " So C programming is also used to support other programming even today."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 569.8,
+            "end": 573.8,
+            "text": " So if you are looking for a job and searching for a job in the job market."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 573.8,
+            "end": 580.8,
+            "text": " Then obviously if you go to a company like this, which is doing this kind of work, then you must know C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 580.8,
+            "end": 586.8,
+            "text": " One more thing I would like to mention here that C programming is a stepping stone to learn C++."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 586.8,
+            "end": 592.8,
+            "text": " If you know C to learn C++, then it becomes very easy for you to learn C++."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 592.8,
+            "end": 596.8,
+            "text": " I would say that you have learned 60% C++ if you have learned C."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 596.8,
+            "end": 603.8,
+            "text": " And even more than that, because once you have learned all these constructs, then there is only a little more syntax that you have to see C++."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 603.8,
+            "end": 608.8,
+            "text": " And you are ready to do C++ programming if you have learned C programming properly."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 608.8,
+            "end": 614.8,
+            "text": " C and C++ programming languages are also used to solve competitive programming problems."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 614.8,
+            "end": 621.8,
+            "text": " Because there is a time constraint and your program will run fastest when you use C or C++."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 622.8,
+            "end": 627.8,
+            "text": " That's why C programming language has made such a big place in the developer community."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 627.8,
+            "end": 634.8,
+            "text": " Those who do competitive programming in their hearts and those who work in companies like game programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 634.8,
+            "end": 639.8,
+            "text": " Or someone is writing a library like SciPy, Scikit-learn and NumPy."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 639.8,
+            "end": 642.8,
+            "text": " C works like a messiah for them."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 642.8,
+            "end": 647.8,
+            "text": " So guys, C programming has made its place in the hearts of programmers for 50 years."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 647.8,
+            "end": 652.8,
+            "text": " And I hope that with the help of this course, I will teach you C programming very well."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 652.8,
+            "end": 657.8,
+            "text": " I will try to keep this course separate from all the other boring book courses."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 657.8,
+            "end": 661.8,
+            "text": " And I will try to deliver the most value to you."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 661.8,
+            "end": 666.8,
+            "text": " Along with that, I will make this course interactive in which I will keep giving you exercises, quizzes, etc."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 666.8,
+            "end": 669.8,
+            "text": " And I will keep giving you feedback according to your inputs."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 669.8,
+            "end": 672.8,
+            "text": " And I will make a solution to it and give you a shout out."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 672.8,
+            "end": 676.8,
+            "text": " If any of you have seen my old course, then you will know who I am talking about."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 676.8,
+            "end": 679.8,
+            "text": " So I would like you to join this course."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 679.8,
+            "end": 682.8,
+            "text": " And from here we will start our journey of C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 682.8,
+            "end": 690.8,
+            "text": " All the software that is used in today's day to day, like compilers, databases, web servers, etc."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 690.8,
+            "end": 693.8,
+            "text": " All these things are written in C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 693.8,
+            "end": 696.8,
+            "text": " And their code is still maintained in C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 696.8,
+            "end": 699.8,
+            "text": " So C programmers are still in demand today."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 699.8,
+            "end": 705.8,
+            "text": " C programming is used where you want to squeeze the performance as much as possible."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 705.8,
+            "end": 708.8,
+            "text": " You want to squeeze the performance as much as possible."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 708.8,
+            "end": 711.8,
+            "text": " You want to get the most out of your program in the shortest time."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 711.8,
+            "end": 713.8,
+            "text": " And with maximum accuracy."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 713.8,
+            "end": 720.8,
+            "text": " And where you want to keep the memory in control, you use C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 720.8,
+            "end": 726.8,
+            "text": " This is the reason that half of the web that runs through Apache and Nginx servers."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 726.8,
+            "end": 728.8,
+            "text": " It is written in C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 728.8,
+            "end": 732.8,
+            "text": " Yes, guys, most of the parts of Apache and Nginx are written in C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 732.8,
+            "end": 737.8,
+            "text": " If you are a web admin or have any connection with the administration of a website."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 737.8,
+            "end": 740.8,
+            "text": " Then you will know what Apache and Nginx are."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 740.8,
+            "end": 743.8,
+            "text": " And if you don't know, then I will tell you that these are web servers."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 743.8,
+            "end": 746.8,
+            "text": " With the help of which scalable websites are served."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 746.8,
+            "end": 751.8,
+            "text": " So guys, whatever languages come in the market, whether it is Perl, Python, Ruby or Java."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 751.8,
+            "end": 755.8,
+            "text": " C programming will make its place in the hearts of programmers."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 755.8,
+            "end": 759.8,
+            "text": " And C programming's demand will continue for 5 to 10 years from today."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 760.8,
+            "end": 765.8,
+            "text": " Guys, the motive behind bringing this course for free today is that it reaches as many people as possible."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 765.8,
+            "end": 767.8,
+            "text": " That's why I will request all of you today."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 767.8,
+            "end": 771.8,
+            "text": " That while supporting this initiative, you pick up your phone right now."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 771.8,
+            "end": 774.8,
+            "text": " WhatsApp, Facebook, share it in all the groups."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 774.8,
+            "end": 776.8,
+            "text": " And spread it to as many people as possible."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 776.8,
+            "end": 778.8,
+            "text": " Whether it is your school's programming group."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 778.8,
+            "end": 781.8,
+            "text": " Whether it is the group of people in your job team."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 781.8,
+            "end": 785.8,
+            "text": " Show everyone that C programming course has started in Hindi."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 785.8,
+            "end": 787.8,
+            "text": " And I want as many people as possible to join the course."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 787.8,
+            "end": 789.8,
+            "text": " The way I am making this course reach people."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 789.8,
+            "end": 792.8,
+            "text": " In the same way, I want you to support me in this initiative."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 792.8,
+            "end": 795.8,
+            "text": " And I have full faith that you will definitely support me."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 795.8,
+            "end": 798.8,
+            "text": " So if you are connected to any social media programmer."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 798.8,
+            "end": 801.8,
+            "text": " Then share the playlist of this video in it."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 801.8,
+            "end": 802.8,
+            "text": " What will happen with this?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 802.8,
+            "end": 804.8,
+            "text": " Most of the people will be able to learn C programming language with you."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 804.8,
+            "end": 807.8,
+            "text": " And I will bring such courses for you for free."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 807.8,
+            "end": 810.8,
+            "text": " After this course of C programming, I will plan the data structure."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 810.8,
+            "end": 812.8,
+            "text": " And the things of the advanced C level."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 812.8,
+            "end": 813.8,
+            "text": " Like C++."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 814.8,
+            "end": 816.8,
+            "text": " Which was made by Janis Taustrup."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 816.8,
+            "end": 817.8,
+            "text": " By improving C."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 817.8,
+            "end": 819.8,
+            "text": " So we will see that too in another course."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 819.8,
+            "end": 821.8,
+            "text": " If the response of this course was good."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 821.8,
+            "end": 823.8,
+            "text": " So guys, do tell me in the comment section."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 823.8,
+            "end": 826.8,
+            "text": " Are you as excited about this course as I am?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 826.8,
+            "end": 828.8,
+            "text": " We will learn here in the course of C programming."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 828.8,
+            "end": 829.8,
+            "text": " What are the variables?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 829.8,
+            "end": 830.8,
+            "text": " What are the functions?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 830.8,
+            "end": 831.8,
+            "text": " What are the pointers?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 831.8,
+            "end": 832.8,
+            "text": " What are the structures?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 832.8,
+            "end": 834.8,
+            "text": " How is the efficient program written?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 834.8,
+            "end": 836.8,
+            "text": " How is the logic of programming made?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 836.8,
+            "end": 838.8,
+            "text": " What should be your mental state?"
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 838.8,
+            "end": 840.8,
+            "text": " Whenever you tackle a programming question."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 840.8,
+            "end": 842.8,
+            "text": " I want to tell you all these things in this video."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 842.8,
+            "end": 846.8,
+            "text": " And these pointers are taught in such a bad way."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 846.8,
+            "end": 848.8,
+            "text": " I am telling you from my experience."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 848.8,
+            "end": 850.8,
+            "text": " According to the books I have read."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 850.8,
+            "end": 851.8,
+            "text": " I am telling you."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 851.8,
+            "end": 852.8,
+            "text": " I have seen the material online."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 852.8,
+            "end": 854.8,
+            "text": " Pointers are told by confusing a lot."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 854.8,
+            "end": 858.8,
+            "text": " I will explain to you with a very good analogy."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 858.8,
+            "end": 860.8,
+            "text": " And I will tell you that you will also say."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 860.8,
+            "end": 861.8,
+            "text": " This was such an easy thing."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 861.8,
+            "end": 863.8,
+            "text": " You were scared by just hearing the name."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 863.8,
+            "end": 865.8,
+            "text": " So guys share this video."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 865.8,
+            "end": 866.8,
+            "text": " We will meet in the next video."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 866.8,
+            "end": 868.8,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 868.8,
+            "end": 870.8,
+            "text": " Don't forget to like the video."
+        },
+        {
+            "number": "1",
+            "tittle": "Why_Learn_C_Programming_Language_C",
+            "start": 870.8,
+            "end": 872.8,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " After watching this course, you will become the champion of C programming. Hi, guys, welcome to the C programming series. I, Harry, will be your instructor during this course. This course of C programming tutorials will be released on YouTube for free. This course is for all those people who want to learn C programming from zero to pro level. Or it is possible that you have started computer programming. This course is also for those people who have recently started computer programming. And they are exploring more about what is computer programming, how to learn it, and how to write good and efficient programs. C is a very old programming language. In this video, I will tell you why you should learn C programming. Why is it as important in today's time as it used to be a long time ago? And in fact, I will say that its importance is increasing in today's time. Why is it so? And why should you learn C programming? In this video, we will learn how to do C programming in the modern era. What kind of techniques should we learn in today's time to learn C programming? How important is C programming in the job market? How can we dominate the job market with C programming? And how is this course going to be different from other courses? I am going to give you all these details in this video. Guys, I made a Learn C in 1 video on which you got countless comments. You said that it was fun. There were many people who said that they didn't like C at all. And after watching that video, they said that they are interested in C. I want to thank all those people. And keeping their requests in mind, I have brought this course in front of you today. I got countless comments in my Learn C in 1 video that I want a full tutorial. So today, the full tutorial has arrived. And I was working on this tutorial for a long time. And finally, I am releasing its first video today. Guys, you told me in the comment section that most of the C programming courses are very high priced. And after buying them, you don't even know whether you will understand it or not. I have brought this C programming course for you so that it reaches as many people as possible. And most of the people can use C programming with good IDE and good practices in today's time. I fully agree with you that there is no guarantee that you will understand C programming even after paying. To support and appreciate this free initiative of mine, I want you all to leave a like on this video. Liking my motivation increases a lot. In this video, I will not bore you by telling you more theory and unnecessary details. I will not tell you that bookish language that you see in all the books. I want to make this course unique and different. I want you to be able to write simple programs directly by watching it. And after that, it will depend on your practice. Where do you take your C programming level? In most of the part, I will take you directly to coding. I will show you how to achieve something by writing a direct code. This point will make this course different from the other courses. Here I will break down everything. I hope you have seen my first course. All the people who have seen my old course or are watching my course will know what I am talking about. Guys, I have not been able to upload videos continuously for a long time. The reason for that was that I was working on a series of C programming. Before making this course of C programming, I have had discussions with many top-level C programmers. In which I talked to IIT professors, software engineers of the industry, and lead software engineers. And I want to thank all those people before starting this course. Thank you very much to all the people who gave me a good consultation before making this course. To join this course of C programming, write your name in the comment section below. I am going to make a list of seriously official students this time. And your name will not be included in that list if you have not commented. That's why I want you to comment your name below right now. So that you can become an official part of this C programming course. If you learn any programming language in today's date, you will ensure that it remains stable for at least 5 years. And in usage stats, it should be in its position top for at least 5 years. Now let's understand why you should learn C programming. In a few years, C programming will now make its 50th birthday. This is a language called Janding Prologue and PLM, which you may not have heard of. C programming has earned so much name in 50 years and made its place in the hearts of so many programmers. That you can't even think of it. And left behind languages like PLM and Prologue. C programming is going to gain more popularity in the next 5 to 10 years. And its popularity is increasing with time. And seeing all this, it seems that the scope of C programming will never end in the future. In any kind of developer survey of every year, C programming is always among the top 10 programming languages. C programming is one of the most popular skills in the software market. It is one of the most demanded skills. And if you know C programming, then your chances of getting hired are ten times higher. The reason for this is that C is fast, popular and easy to use. Yes, you heard it right. C is very easy to use. If you keep some constructs in mind and use them, learn to write good code, C is very powerful. Once you understand how things work. Now let's talk about why C is so fast. C is so fast because C has a lot of control in the hands of the programmer. The programmer can manage his own memory. The programmer has so much control that if he plans his logic well, plans his algorithm. Then he can get as close to the machine level code as possible. Because of which you can write the fastest code in C programming. It is possible that if you implement the same logic in Python, then it will not be fast. That's why whenever you need speed, C programming is used. Whenever you want to keep the latency as low as possible, C programming is used. Whenever you want to make something like a game engine in which you expect action as soon as you press a button. C programming is very popular there. And a language like C programming works like a messiah at such times. Now let's talk about who has used C and who uses it. What kind of things are written in C. First of all, I would like to talk about Linux Operating System. You must have heard the name of Linux Operating System. If you have been programming for some time, like Ubuntu, Red Hat, all these are Linux distributions. Linus Torvalds had made Linux and he wrote most of the part of Linux in C programming language. C programming language is such a popular programming language that a database like MySQL is written in C. And MySQL database is such a thing that everyone uses. Today, MySQL runs in many production databases and servers. So you can understand how popular C programming is. Along with that, Python's C Python is written in C programming language. Along with that, Ruby programming language and Perl programming language, most of the parts of it are written in C. Along with that, Java's first compiler was written in C programming language. And you will be surprised to know that most of the operating systems you are using, whether it is Mac, Linux, or Windows, most of the parts are written in C programming language. What is the reason for all this? The reason for all this is that C is the lowest level portable language. It means that C is the lowest level language in which you have so much control that you can reach the machine code. If I talk about the low level from C, then it is assembly language. But it becomes very difficult to code in assembly language. Now if you don't understand what assembly language is, what are CPU instructions, what are CPU cycles, then I will tell you to wait a little and learn C programming. Give your full focus to making programs and don't get into this part that how does the compiler work, how do all these things happen. I will say that until you succeed in writing a basic level program, don't get into all these things. And yes, all these things are also important and we will see in the coming videos. We will also touch on all these things a little bit. But I want to make you a champion in C programming with the help of this tutorial series. So as I told you that C programming language is the lowest level portable language. This is a language with which you can get the closest to the CPU instructions. Because of which it runs very fast. Obviously, now what happens is that when we do programming in a language like Python, it is a little easy. So if the syntax of a language is very easy, then it is compromised in speed. But what is in C, its syntax is also easy compared to the speed it provides. And that's why C programming language is written in C programming in libraries like NumPy, Scikit-learn, and Skypy. And its Python distribution has been made. Then Python programmers can use it to run the code of C programming. With which their code will run fast. So C programming is also used to support other programming even today. So if you are looking for a job and searching for a job in the job market. Then obviously if you go to a company like this, which is doing this kind of work, then you must know C programming. One more thing I would like to mention here that C programming is a stepping stone to learn C++. If you know C to learn C++, then it becomes very easy for you to learn C++. I would say that you have learned 60% C++ if you have learned C. And even more than that, because once you have learned all these constructs, then there is only a little more syntax that you have to see C++. And you are ready to do C++ programming if you have learned C programming properly. C and C++ programming languages are also used to solve competitive programming problems. Because there is a time constraint and your program will run fastest when you use C or C++. That's why C programming language has made such a big place in the developer community. Those who do competitive programming in their hearts and those who work in companies like game programming. Or someone is writing a library like SciPy, Scikit-learn and NumPy. C works like a messiah for them. So guys, C programming has made its place in the hearts of programmers for 50 years. And I hope that with the help of this course, I will teach you C programming very well. I will try to keep this course separate from all the other boring book courses. And I will try to deliver the most value to you. Along with that, I will make this course interactive in which I will keep giving you exercises, quizzes, etc. And I will keep giving you feedback according to your inputs. And I will make a solution to it and give you a shout out. If any of you have seen my old course, then you will know who I am talking about. So I would like you to join this course. And from here we will start our journey of C programming. All the software that is used in today's day to day, like compilers, databases, web servers, etc. All these things are written in C programming. And their code is still maintained in C programming. So C programmers are still in demand today. C programming is used where you want to squeeze the performance as much as possible. You want to squeeze the performance as much as possible. You want to get the most out of your program in the shortest time. And with maximum accuracy. And where you want to keep the memory in control, you use C programming. This is the reason that half of the web that runs through Apache and Nginx servers. It is written in C programming. Yes, guys, most of the parts of Apache and Nginx are written in C programming. If you are a web admin or have any connection with the administration of a website. Then you will know what Apache and Nginx are. And if you don't know, then I will tell you that these are web servers. With the help of which scalable websites are served. So guys, whatever languages come in the market, whether it is Perl, Python, Ruby or Java. C programming will make its place in the hearts of programmers. And C programming's demand will continue for 5 to 10 years from today. Guys, the motive behind bringing this course for free today is that it reaches as many people as possible. That's why I will request all of you today. That while supporting this initiative, you pick up your phone right now. WhatsApp, Facebook, share it in all the groups. And spread it to as many people as possible. Whether it is your school's programming group. Whether it is the group of people in your job team. Show everyone that C programming course has started in Hindi. And I want as many people as possible to join the course. The way I am making this course reach people. In the same way, I want you to support me in this initiative. And I have full faith that you will definitely support me. So if you are connected to any social media programmer. Then share the playlist of this video in it. What will happen with this? Most of the people will be able to learn C programming language with you. And I will bring such courses for you for free. After this course of C programming, I will plan the data structure. And the things of the advanced C level. Like C++. Which was made by Janis Taustrup. By improving C. So we will see that too in another course. If the response of this course was good. So guys, do tell me in the comment section. Are you as excited about this course as I am? We will learn here in the course of C programming. What are the variables? What are the functions? What are the pointers? What are the structures? How is the efficient program written? How is the logic of programming made? What should be your mental state? Whenever you tackle a programming question. I want to tell you all these things in this video. And these pointers are taught in such a bad way. I am telling you from my experience. According to the books I have read. I am telling you. I have seen the material online. Pointers are told by confusing a lot. I will explain to you with a very good analogy. And I will tell you that you will also say. This was such an easy thing. You were scared by just hearing the name. So guys share this video. We will meet in the next video. Thank you so much guys for watching this video. Don't forget to like the video. And I will see you next time."
+}

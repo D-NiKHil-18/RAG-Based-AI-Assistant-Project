@@ -1,0 +1,425 @@
+{
+    "chunks": [
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 0.0,
+            "end": 24.0,
+            "text": " After watching this video, you will learn how to use modern C compiler and tools.  Guys, you guys increase your excitement level because in this video, we will write our first program.  Yes, you guys heard it right. We are going to write our first program in this video.  And I will show you guys by running it. And you guys will run it yourself.  Guys, whenever anyone goes to the battlefield, especially when he goes to the battlefield of war,"
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 24.0,
+            "end": 47.26,
+            "text": " then the weapons are very important. Similarly, programming is also a part of it.  If you guys do programming and you are not using your tools and weapons properly,  then what will happen is that your programming will not be as efficient as you can do.  That means you will lose the opportunity to save your time and good programs.  That's why I will introduce you guys to modern compiler and tools."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 47.26,
+            "end": 71.86,
+            "text": " Not just now, but during the entire course, as the course progresses and as things come,  I will tell you guys what things you should use in the modern era.  Like I give you an example, turbo C and turbo C++ have been discontinued at today's date.  These two IDE were used in the old days, but where it comes to today's modern era,  we do not use these IDE's. Why? Because we have better alternatives in today's date."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 71.86,
+            "end": 100.56,
+            "text": " We will use them. Guys, here I want to clear the difference between IDE and compiler.  Guys, we will use IDE and compiler here. Now you guys will think what is IDE and what is compiler?  I will explain the difference between the two. IDE is an integrated development environment  which is a better alternative to a text editor like notepad. Why is it a better alternative?  It is a better alternative because you can do syntax highlighting and syntax checking in it."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 100.56,
+            "end": 126.56,
+            "text": " That means if you put a bracket less, it will shine red and you will know that  I have put a bracket less and I should fix my program by putting a bracket.  Along with that, it keeps giving you a warning in small side that this line is wrong and that line is wrong.  And it gives you a good environment like you can run the compiler there.  You do not need to open a separate terminal. We will use the IDE called Visual Studio Code here."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 126.56,
+            "end": 152.06,
+            "text": " Now you guys will think why Visual Studio Code? Because it is from Microsoft, it is free, it is open source.  We will use it because the community is set up day by day on a daily basis on GitHub.  People keep talking about issues, people keep improving this tool.  Moreover, this is a very good IDE and many people have adopted it.  I will come back to the difference between IDE and C compiler. IDE is for you,"
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 152.06,
+            "end": 181.06,
+            "text": " only the program you write, it helps you to write it well and to see it well.  But the task of the compiler is completely different. The compiler will convert the text you wrote in this program  in the CPU instructions, that is, in the executable.  If you only install IDE and do not install the compiler, then you have only installed a tool that writes code well.  You have not installed anything yet that compiles your program and helps you convert it in machine instructions."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 181.06,
+            "end": 211.06,
+            "text": " We will use Visual Studio Code as IDE and we will tell Visual Studio Code which compiler we want to use.  If you are in Mac or Linux based operating system, then I will tell you that your compiler is already installed.  So you have to use similar steps and install Visual Studio Code.  I will tell you for Windows because the majority of people use Windows now.  We will have to install the compiler in Windows. I will show you how to install the compiler."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 212.06,
+            "end": 252.06,
+            "text": " Let's go to Google Chrome and see how we can install this compiler and IDE.  Guys, before starting any kind of installation, I want to tell you that if you do not understand the technicality,  then you do not have to worry much because here we will write the basic C programs first.  After that, you can come back and learn how things work, what are CPU instructions, how to make C programs efficient.  All these things come later. First of all, we have to be successful in starting basic C programming."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 252.06,
+            "end": 281.06,
+            "text": " So first of all, your target should be that whatever I am telling you now, your compiler, your IDE, everything should be set as I told you.  And the program that we are going to run in this video, that is, you should be successful in making your first program.  With that said, I start the installation of IDE and the installation of compiler.  Listen carefully to what I am telling you and do as I am doing.  So guys, I have come to my computer and now I will open Google Chrome browser."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 281.06,
+            "end": 309.06,
+            "text": " As you can see, my browser is open here. I will type in Google search, download Visual Studio Code.  As soon as I type this, you see the first result that I see is from Microsoft.  I will click on it and as soon as I go inside it, as you can see, I am getting download options.  I will install Visual Studio Code in the download options.  Guys, let's wait for a while and if you have not liked this video till then, I will say that you give this video a thumbs up."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 309.06,
+            "end": 337.06,
+            "text": " So our Visual Studio Code has been downloaded as you can see.  I will simply open it. You can click here and open it or you can double click on the folder where it has been downloaded.  Here I will click on next, accept the agreement, read the whole agreement.  I have read it all, now I will click on next and as soon as it shows the default location, I will install it in the same default location.  Now it is saying here, don't create a start menu folder, I will not do anything."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 337.06,
+            "end": 370.06,
+            "text": " I will simply click on next and here it is saying some things that add open with code action to Windows Explorer.  So I will not mess with all these things, I will simply click on next and click on install.  So whatever things I have kept as default, I have simply clicked on next, next, next, next and I have simply installed my Visual Studio Code.  Now my Visual Studio Code is being installed on my computer as you can see.  As I am telling you the steps, you guys follow it and here is a tick on launch Visual Studio Code."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 370.06,
+            "end": 391.06,
+            "text": " I will leave it as it is and click on finish.  As soon as I click on finish, you guys see my Visual Studio Code has been opened.  I hope that everyone's Visual Studio Code has been run properly and you guys have reached here at least.  Now what we have to do is create a new folder here and write our C files.  But we have just installed IDE, we have not installed compiler."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 391.06,
+            "end": 421.06,
+            "text": " As I told you, the IDE is Integrated Development Environment, it is used to write our code.  Compiler is used to make the machine instructions of our code, that is, the .exe file that is called here in Windows.  So whatever code we write, it will have a .exe file.  That will be our software.  To make that software from our .c file, we need a utility and that utility is called compiler."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 421.06,
+            "end": 453.06,
+            "text": " So let's go back to our Google Chrome and download the compiler.  If you guys write here C programming in VS Code and hit enter, then the page of code.visualstudio.com will open here.  Now C and C++ programming is very similar, so they have clubbed it.  I would like to take you down here, C++ is written here, you can click here and then click on MinGW on Windows.  Now here this link may be that if you ever see it, then this link should not be there."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 453.06,
+            "end": 474.06,
+            "text": " That's why I will put the link to download our MinGW compiler in the description.  And as soon as I click on it, you can come here on this page and as soon as I click on it, it says installation source forge.  I will click on it.  Now why did I come here through this link?  Because this is officially given by Microsoft."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 474.06,
+            "end": 490.06,
+            "text": " I trust Microsoft.  I clicked on MinGW on Windows and downloaded my compiler from here.  My compiler is about to be downloaded.  So see my compiler is being downloaded here and I let it download.  And till then I tell you that the compilers are of many types."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 490.06,
+            "end": 517.06,
+            "text": " It is not necessary that you use MinGW.  C's compiler is of different types, but the MinGW that we will do here is absolutely fit for us.  Even if you make an application of production level, you can use MinGW compiler.  So MinGW compiler is a safe option, that's why Microsoft has linked it to its website.  Now, you can open this MinGW that we have downloaded and run it."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 517.06,
+            "end": 547.06,
+            "text": " After that, I will simply click on next and it says getting repository description.  You don't have to do anything, just click on next and just like we did before, I will click on next.  And as soon as I click on next, see it has started installing MinGW in my computer.  So to remind you, I tell you again that we have not changed any default option of Visual Studio Code, nor have we changed MinGW.  Simply we clicked on next and where we had to accept the license, we accepted the license."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 547.06,
+            "end": 573.06,
+            "text": " So as you can see, my installation is complete here, so I will click on next and it says click next to continue the installation.  And after doing this, I will click on finish.  Now the step I am going to tell you, you have to do it very carefully, so listen to me very carefully.  You go to your My Computer, go to C and go to Program Files, where you will find a folder named MinGWW64.  That folder is very important, in that the compiler we have just installed is installed."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 573.06,
+            "end": 599.06,
+            "text": " Now what we have to do is open this folder and open this folder here.  Then double click on MinGW32 and then double click on bin.  I will bring you back to Program Files, then MinGWW64, then there will be a folder here, just open it.  Then MinGW32 and then you have to come inside the bin.  After doing this, you have to copy this path, so you have to press ctrl c and copy this whole path."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 599.06,
+            "end": 625.06,
+            "text": " And after that you will right click on your desktop, go to My PC and go to properties.  Listen to me carefully, after going to properties, you will go to advanced system settings.  And after that you will go to environment variables.  I tell you again, I right clicked on this PC, advanced system settings and then clicked on environment variables.  After this, you will get an environment variable named path, select it and click on edit."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 625.06,
+            "end": 650.06,
+            "text": " Path, edit, I clicked, then after that you click on new.  After clicking on new, you will get a typing prompt here, paste whatever you copied and enter it.  After that, you can click on ok here and click on ok again.  Click on ok again and close everything by clicking ok.  What have you done now? We have added this folder in our computer path."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 650.06,
+            "end": 690.06,
+            "text": " That means whenever I want gcc.exe, which is our C compiler, gcc.exe, I will write gcc from my terminal and this full path will automatically take it from there.  I tell you again, whatever things we add in the path, the folder we add in the path variable, we can directly access the exe files in that folder by name.  That means if I write gcc, then I will be able to invoke it directly, otherwise I would have to give the full path.  Now you are not understanding all these things very well, that's totally fine.  If you are a beginner, then I will not force you to understand all these things."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 690.06,
+            "end": 726.06,
+            "text": " Do whatever I have told you and in the coming time, as you write good C programs and your understanding will increase, then you can come back here and understand it better in revision time.  But if you have understood that now we can use gcc from any terminal, then that should be enough.  At this point, I will suggest you to restart your computer.  Because we have just installed Visual Studio Code, we have just installed C compiler, so it would be better if you restart it.  So I have come back here after restarting my computer and now I will open my Visual Studio Code again."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 726.06,
+            "end": 759.06,
+            "text": " I will click on the file, I will click on the open folder and you can make a folder anywhere in your computer by clicking on the open folder.  And there we will make our C project, I will make a new folder here and I will write cc tutorials and course here and I will enter it.  I will click on the select folder and I have selected this folder in Visual Studio Code.  Now I will give you a quick introduction of Visual Studio Code, I will not tell you in much detail, I will give you a quick introduction.  C tutorials course is written here, this folder is open in Visual Studio Code."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 759.06,
+            "end": 792.06,
+            "text": " This is our icon, this is the new file, this is the new directory.  If I click here and write main.c, then I have made a .c file here and if I click on it and write my directory, then a folder will be created here.  And the folder named .vs code is already made here.  At this point, I will suggest you to click here, the icons you see here, the first one is explorer, the second one is search, the third one is git.  Which is used to control the source, then a mini debugger is given here by Visual Studio Code."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 792.06,
+            "end": 828.06,
+            "text": " After that extensions, extensions are used to increase the capabilities of Visual Studio Code.  So if I click on the extension, then I will suggest you to search for cc++ intelligence and you will get an extension from Microsoft.  Click on install and after clicking on install, it will be installed, it will not take much time.  After that, you have installed it, you come back here in the .c file and this intelligence helps us in giving suggestions, in improving our code.  For example, if I write main here and hit enter, see it gave me some code."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 828.06,
+            "end": 852.06,
+            "text": " Now what does this code do, don't worry too much, I will press ctrl z and render it again.  I just wanted to tell you what it does.  Before we make our first program, I want to tell you a little bit more about Visual Studio Code.  Along with this, if you click on the gear icon below, then you will see some options in front of you.  Like command palette, settings, extensions, keyboard shortcuts."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 852.06,
+            "end": 879.06,
+            "text": " Here I will click on keyboard shortcuts and by clicking on keyboard shortcuts, I will configure some shortcuts for you.  Like the format document, I want to keep a shortcut for it, ctrl shift and h.  So I have kept ctrl shift and h here, I have configured it by pressing the shortcut and pressing the enter key.  Similarly, there are many things, Visual Studio Code will become a separate topic on its own.  That's why I won't go much in it and I will keep the default things."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 879.06,
+            "end": 904.06,
+            "text": " After that, I will click here and click on settings here.  After that, I will search for mouse wheel and it is written here, editor mouse wheel zoom.  I will check it, you guys ensure it is a check.  What will happen with this is that as soon as you press ctrl and scroll, you can make your text smaller and bigger.  Whatever file you write in, you can turn it by pressing the mouse wheel and making it smaller and bigger."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 904.06,
+            "end": 921.06,
+            "text": " This thing comes in handy.  Now I will tell you guys, you guys write main and as soon as you write main, see here, something is coming by writing code snippet.  And it is coming by writing code snippet for main.  You click on it and some code has already been given to us by Visual Studio Code.  This is the benefit of using an IDE."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 921.06,
+            "end": 940.06,
+            "text": " So guys, as I told you the difference between IDE and compiler, IDE is what you have.  The source code helps you to see it well and helps you to write fast.  We will see how this work is done.  For now, you guys just understand that instead of writing code in notepad, we will write code here.  And why is it good?"
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 940.06,
+            "end": 955.06,
+            "text": " We will see this with time.  I will tell you a few things.  For example, if your name is Camel is a good boy, this is the name of a variable.  And it is written in the camel case.  So if you guys write c, it will suggest you that Camel is a good boy."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 955.06,
+            "end": 971.06,
+            "text": " Then you can click and take the whole variable.  And you will have to type it all in the notepad.  So here you guys have an advantage.  And if you guys don't understand this thing, then I will say that you guys stay with this course.  Now we will see how IDE, Visual Studio Code, and Visual Studio Code are going to be beneficial for us."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 971.06,
+            "end": 985.06,
+            "text": " And Visual Studio Code is a very good IDE in itself.  That's why I got you guys installed.  After this, you write here printf and write here hello world.  This is our first program.  And here you put a semicolon."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 985.06,
+            "end": 998.06,
+            "text": " Save it with ctrl s.  After that, I will tell you guys here.  You guys write hash include.  And after that you guys write stdio.h.  And after that you guys close it like this."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 998.06,
+            "end": 1011.06,
+            "text": " Save control like this.  And after saving, you guys click here in the terminal.  Click on the new terminal.  After this, you guys will write here gcc.  So here this error will give gcc."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1011.06,
+            "end": 1024.06,
+            "text": " Fatal error no input files.  If you guys don't get this error.  And you guys get another error that gcc is not recognized as an internal or external command.  So I have made a video for that.  You guys go to the YouTube channel page."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1024.06,
+            "end": 1036.06,
+            "text": " Click here on search.  And as soon as you search by writing gcc, you will get this video of mine.  Gcc is not recognized as an internal or external command.  You guys watch it.  And by the way, there should be no error."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1036.06,
+            "end": 1051.06,
+            "text": " If you guys have done the steps correctly.  But in case 0.001% if the error comes, then the video is ready.  Now I will come back here and write here gcc main.c.  And I will hit enter.  I will write gcc main.c here."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1051.06,
+            "end": 1065.06,
+            "text": " See here a dot exe has been created.  Now what I will do here I will write a and press the tab.  So dot slash a dot exe will take it.  That is, run a dot exe in this directory.  As soon as I hit enter, you guys see here hello world has been written."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1065.06,
+            "end": 1075.06,
+            "text": " Our program has been executed.  This was our first program.  Which prints hello world on the screen.  So guys congratulations.  Write in the comment section too."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1075.06,
+            "end": 1087.06,
+            "text": " You guys have made your first program.  Which prints hello world.  I will suggest you guys to write something else instead of hello world.  And you guys do some experiments there.  And make me a program and show me below."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1087.06,
+            "end": 1101.06,
+            "text": " What else can you print?  I also want to see how you change it.  We will see about this program in the coming videos.  For now, just copy and paste it as it is.  Simply run it."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1101.06,
+            "end": 1111.06,
+            "text": " You will get this program in the description.  I will give you the link.  Otherwise, this is a small one.  You just have to enter the main and add this line.  I would like to tell you again that I will describe this program well."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1111.06,
+            "end": 1123.06,
+            "text": " In the coming videos.  And I will clear your concept.  What is this? What is return? What is main?  What is int? What is hash include?  So for now, your concern should be that this program is running."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1123.06,
+            "end": 1133.06,
+            "text": " Everything is set.  So our environment should be set.  If you want to zoom in visual studio code.  You can zoom by pressing control plus.  This is useful for me."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1133.06,
+            "end": 1143.06,
+            "text": " Because I am recording videos.  But if you need to record something.  Your screen or you want to see big.  In a big monitor.  Then you can use this feature."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1143.06,
+            "end": 1153.06,
+            "text": " During this course.  If we use any features of visual studio code.  I will explain you there.  So guys, I have to tell you once in the comment section.  Did you use visual studio code before?"
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1153.06,
+            "end": 1163.06,
+            "text": " Or you used code blocks.  Like turbo c.  I will definitely tell you in the comment section below.  This is very important for me.  I want to know how many people have already used visual studio code."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1163.06,
+            "end": 1173.06,
+            "text": " So guys, I hope you have understood.  All the things told in this video.  And you guys have installed your visual studio code.  You must have installed it well.  Guys, if you have any issue."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1173.06,
+            "end": 1183.06,
+            "text": " Then tell me in the comment below.  You do not hesitate at all.  In commenting below.  I will take full responsibility.  If you have any issue in your id."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1183.06,
+            "end": 1193.06,
+            "text": " Or any error comes to you.  I will reply to you in the comment below.  If you have not installed the compiler and IDE.  Then there will be a lot of issue.  So you guys must read my pin comment in the description below."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1193.06,
+            "end": 1203.06,
+            "text": " There will be any resource.  To fix your error.  I will put the common errors.  So that you guys can solve your error very easily.  Guys, many people ask me."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1203.06,
+            "end": 1213.06,
+            "text": " What can I do for you?  What can we do for you?  If you guys want.  If you help me.  Then you will see a share button below."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1213.06,
+            "end": 1223.06,
+            "text": " Press the share button below.  If you are connected with any programming group.  Or your job.  There is a group of programmers.  Or if you are in school or college."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1223.06,
+            "end": 1233.06,
+            "text": " Then you must have a group on facebook or whatsapp.  Share these videos there.  I just want this from you guys.  So guys, that's all for this video.  I hope you guys got everything well."
+        },
+        {
+            "number": "3",
+            "title": "Install_Configure_VS_Code_With_C_Compiler_C",
+            "start": 1233.06,
+            "end": 1247.06,
+            "text": " And everything must have gone smooth.  So guys, thank you so much for watching this video.  And I will see you next time.  Thank you."
+        }
+    ],
+    "text": " After watching this video, you will learn how to use modern C compiler and tools. Guys, you guys increase your excitement level because in this video, we will write our first program. Yes, you guys heard it right. We are going to write our first program in this video. And I will show you guys by running it. And you guys will run it yourself. Guys, whenever anyone goes to the battlefield, especially when he goes to the battlefield of war, then the weapons are very important. Similarly, programming is also a part of it. If you guys do programming and you are not using your tools and weapons properly, then what will happen is that your programming will not be as efficient as you can do. That means you will lose the opportunity to save your time and good programs. That's why I will introduce you guys to modern compiler and tools. Not just now, but during the entire course, as the course progresses and as things come, I will tell you guys what things you should use in the modern era. Like I give you an example, turbo C and turbo C++ have been discontinued at today's date. These two IDE were used in the old days, but where it comes to today's modern era, we do not use these IDE's. Why? Because we have better alternatives in today's date. We will use them. Guys, here I want to clear the difference between IDE and compiler. Guys, we will use IDE and compiler here. Now you guys will think what is IDE and what is compiler? I will explain the difference between the two. IDE is an integrated development environment which is a better alternative to a text editor like notepad. Why is it a better alternative? It is a better alternative because you can do syntax highlighting and syntax checking in it. That means if you put a bracket less, it will shine red and you will know that I have put a bracket less and I should fix my program by putting a bracket. Along with that, it keeps giving you a warning in small side that this line is wrong and that line is wrong. And it gives you a good environment like you can run the compiler there. You do not need to open a separate terminal. We will use the IDE called Visual Studio Code here. Now you guys will think why Visual Studio Code? Because it is from Microsoft, it is free, it is open source. We will use it because the community is set up day by day on a daily basis on GitHub. People keep talking about issues, people keep improving this tool. Moreover, this is a very good IDE and many people have adopted it. I will come back to the difference between IDE and C compiler. IDE is for you, only the program you write, it helps you to write it well and to see it well. But the task of the compiler is completely different. The compiler will convert the text you wrote in this program in the CPU instructions, that is, in the executable. If you only install IDE and do not install the compiler, then you have only installed a tool that writes code well. You have not installed anything yet that compiles your program and helps you convert it in machine instructions. We will use Visual Studio Code as IDE and we will tell Visual Studio Code which compiler we want to use. If you are in Mac or Linux based operating system, then I will tell you that your compiler is already installed. So you have to use similar steps and install Visual Studio Code. I will tell you for Windows because the majority of people use Windows now. We will have to install the compiler in Windows. I will show you how to install the compiler. Let's go to Google Chrome and see how we can install this compiler and IDE. Guys, before starting any kind of installation, I want to tell you that if you do not understand the technicality, then you do not have to worry much because here we will write the basic C programs first. After that, you can come back and learn how things work, what are CPU instructions, how to make C programs efficient. All these things come later. First of all, we have to be successful in starting basic C programming. So first of all, your target should be that whatever I am telling you now, your compiler, your IDE, everything should be set as I told you. And the program that we are going to run in this video, that is, you should be successful in making your first program. With that said, I start the installation of IDE and the installation of compiler. Listen carefully to what I am telling you and do as I am doing. So guys, I have come to my computer and now I will open Google Chrome browser. As you can see, my browser is open here. I will type in Google search, download Visual Studio Code. As soon as I type this, you see the first result that I see is from Microsoft. I will click on it and as soon as I go inside it, as you can see, I am getting download options. I will install Visual Studio Code in the download options. Guys, let's wait for a while and if you have not liked this video till then, I will say that you give this video a thumbs up. So our Visual Studio Code has been downloaded as you can see. I will simply open it. You can click here and open it or you can double click on the folder where it has been downloaded. Here I will click on next, accept the agreement, read the whole agreement. I have read it all, now I will click on next and as soon as it shows the default location, I will install it in the same default location. Now it is saying here, don't create a start menu folder, I will not do anything. I will simply click on next and here it is saying some things that add open with code action to Windows Explorer. So I will not mess with all these things, I will simply click on next and click on install. So whatever things I have kept as default, I have simply clicked on next, next, next, next and I have simply installed my Visual Studio Code. Now my Visual Studio Code is being installed on my computer as you can see. As I am telling you the steps, you guys follow it and here is a tick on launch Visual Studio Code. I will leave it as it is and click on finish. As soon as I click on finish, you guys see my Visual Studio Code has been opened. I hope that everyone's Visual Studio Code has been run properly and you guys have reached here at least. Now what we have to do is create a new folder here and write our C files. But we have just installed IDE, we have not installed compiler. As I told you, the IDE is Integrated Development Environment, it is used to write our code. Compiler is used to make the machine instructions of our code, that is, the .exe file that is called here in Windows. So whatever code we write, it will have a .exe file. That will be our software. To make that software from our .c file, we need a utility and that utility is called compiler. So let's go back to our Google Chrome and download the compiler. If you guys write here C programming in VS Code and hit enter, then the page of code.visualstudio.com will open here. Now C and C++ programming is very similar, so they have clubbed it. I would like to take you down here, C++ is written here, you can click here and then click on MinGW on Windows. Now here this link may be that if you ever see it, then this link should not be there. That's why I will put the link to download our MinGW compiler in the description. And as soon as I click on it, you can come here on this page and as soon as I click on it, it says installation source forge. I will click on it. Now why did I come here through this link? Because this is officially given by Microsoft. I trust Microsoft. I clicked on MinGW on Windows and downloaded my compiler from here. My compiler is about to be downloaded. So see my compiler is being downloaded here and I let it download. And till then I tell you that the compilers are of many types. It is not necessary that you use MinGW. C's compiler is of different types, but the MinGW that we will do here is absolutely fit for us. Even if you make an application of production level, you can use MinGW compiler. So MinGW compiler is a safe option, that's why Microsoft has linked it to its website. Now, you can open this MinGW that we have downloaded and run it. After that, I will simply click on next and it says getting repository description. You don't have to do anything, just click on next and just like we did before, I will click on next. And as soon as I click on next, see it has started installing MinGW in my computer. So to remind you, I tell you again that we have not changed any default option of Visual Studio Code, nor have we changed MinGW. Simply we clicked on next and where we had to accept the license, we accepted the license. So as you can see, my installation is complete here, so I will click on next and it says click next to continue the installation. And after doing this, I will click on finish. Now the step I am going to tell you, you have to do it very carefully, so listen to me very carefully. You go to your My Computer, go to C and go to Program Files, where you will find a folder named MinGWW64. That folder is very important, in that the compiler we have just installed is installed. Now what we have to do is open this folder and open this folder here. Then double click on MinGW32 and then double click on bin. I will bring you back to Program Files, then MinGWW64, then there will be a folder here, just open it. Then MinGW32 and then you have to come inside the bin. After doing this, you have to copy this path, so you have to press ctrl c and copy this whole path. And after that you will right click on your desktop, go to My PC and go to properties. Listen to me carefully, after going to properties, you will go to advanced system settings. And after that you will go to environment variables. I tell you again, I right clicked on this PC, advanced system settings and then clicked on environment variables. After this, you will get an environment variable named path, select it and click on edit. Path, edit, I clicked, then after that you click on new. After clicking on new, you will get a typing prompt here, paste whatever you copied and enter it. After that, you can click on ok here and click on ok again. Click on ok again and close everything by clicking ok. What have you done now? We have added this folder in our computer path. That means whenever I want gcc.exe, which is our C compiler, gcc.exe, I will write gcc from my terminal and this full path will automatically take it from there. I tell you again, whatever things we add in the path, the folder we add in the path variable, we can directly access the exe files in that folder by name. That means if I write gcc, then I will be able to invoke it directly, otherwise I would have to give the full path. Now you are not understanding all these things very well, that's totally fine. If you are a beginner, then I will not force you to understand all these things. Do whatever I have told you and in the coming time, as you write good C programs and your understanding will increase, then you can come back here and understand it better in revision time. But if you have understood that now we can use gcc from any terminal, then that should be enough. At this point, I will suggest you to restart your computer. Because we have just installed Visual Studio Code, we have just installed C compiler, so it would be better if you restart it. So I have come back here after restarting my computer and now I will open my Visual Studio Code again. I will click on the file, I will click on the open folder and you can make a folder anywhere in your computer by clicking on the open folder. And there we will make our C project, I will make a new folder here and I will write cc tutorials and course here and I will enter it. I will click on the select folder and I have selected this folder in Visual Studio Code. Now I will give you a quick introduction of Visual Studio Code, I will not tell you in much detail, I will give you a quick introduction. C tutorials course is written here, this folder is open in Visual Studio Code. This is our icon, this is the new file, this is the new directory. If I click here and write main.c, then I have made a .c file here and if I click on it and write my directory, then a folder will be created here. And the folder named .vs code is already made here. At this point, I will suggest you to click here, the icons you see here, the first one is explorer, the second one is search, the third one is git. Which is used to control the source, then a mini debugger is given here by Visual Studio Code. After that extensions, extensions are used to increase the capabilities of Visual Studio Code. So if I click on the extension, then I will suggest you to search for cc++ intelligence and you will get an extension from Microsoft. Click on install and after clicking on install, it will be installed, it will not take much time. After that, you have installed it, you come back here in the .c file and this intelligence helps us in giving suggestions, in improving our code. For example, if I write main here and hit enter, see it gave me some code. Now what does this code do, don't worry too much, I will press ctrl z and render it again. I just wanted to tell you what it does. Before we make our first program, I want to tell you a little bit more about Visual Studio Code. Along with this, if you click on the gear icon below, then you will see some options in front of you. Like command palette, settings, extensions, keyboard shortcuts. Here I will click on keyboard shortcuts and by clicking on keyboard shortcuts, I will configure some shortcuts for you. Like the format document, I want to keep a shortcut for it, ctrl shift and h. So I have kept ctrl shift and h here, I have configured it by pressing the shortcut and pressing the enter key. Similarly, there are many things, Visual Studio Code will become a separate topic on its own. That's why I won't go much in it and I will keep the default things. After that, I will click here and click on settings here. After that, I will search for mouse wheel and it is written here, editor mouse wheel zoom. I will check it, you guys ensure it is a check. What will happen with this is that as soon as you press ctrl and scroll, you can make your text smaller and bigger. Whatever file you write in, you can turn it by pressing the mouse wheel and making it smaller and bigger. This thing comes in handy. Now I will tell you guys, you guys write main and as soon as you write main, see here, something is coming by writing code snippet. And it is coming by writing code snippet for main. You click on it and some code has already been given to us by Visual Studio Code. This is the benefit of using an IDE. So guys, as I told you the difference between IDE and compiler, IDE is what you have. The source code helps you to see it well and helps you to write fast. We will see how this work is done. For now, you guys just understand that instead of writing code in notepad, we will write code here. And why is it good? We will see this with time. I will tell you a few things. For example, if your name is Camel is a good boy, this is the name of a variable. And it is written in the camel case. So if you guys write c, it will suggest you that Camel is a good boy. Then you can click and take the whole variable. And you will have to type it all in the notepad. So here you guys have an advantage. And if you guys don't understand this thing, then I will say that you guys stay with this course. Now we will see how IDE, Visual Studio Code, and Visual Studio Code are going to be beneficial for us. And Visual Studio Code is a very good IDE in itself. That's why I got you guys installed. After this, you write here printf and write here hello world. This is our first program. And here you put a semicolon. Save it with ctrl s. After that, I will tell you guys here. You guys write hash include. And after that you guys write stdio.h. And after that you guys close it like this. Save control like this. And after saving, you guys click here in the terminal. Click on the new terminal. After this, you guys will write here gcc. So here this error will give gcc. Fatal error no input files. If you guys don't get this error. And you guys get another error that gcc is not recognized as an internal or external command. So I have made a video for that. You guys go to the YouTube channel page. Click here on search. And as soon as you search by writing gcc, you will get this video of mine. Gcc is not recognized as an internal or external command. You guys watch it. And by the way, there should be no error. If you guys have done the steps correctly. But in case 0.001% if the error comes, then the video is ready. Now I will come back here and write here gcc main.c. And I will hit enter. I will write gcc main.c here. See here a dot exe has been created. Now what I will do here I will write a and press the tab. So dot slash a dot exe will take it. That is, run a dot exe in this directory. As soon as I hit enter, you guys see here hello world has been written. Our program has been executed. This was our first program. Which prints hello world on the screen. So guys congratulations. Write in the comment section too. You guys have made your first program. Which prints hello world. I will suggest you guys to write something else instead of hello world. And you guys do some experiments there. And make me a program and show me below. What else can you print? I also want to see how you change it. We will see about this program in the coming videos. For now, just copy and paste it as it is. Simply run it. You will get this program in the description. I will give you the link. Otherwise, this is a small one. You just have to enter the main and add this line. I would like to tell you again that I will describe this program well. In the coming videos. And I will clear your concept. What is this? What is return? What is main? What is int? What is hash include? So for now, your concern should be that this program is running. Everything is set. So our environment should be set. If you want to zoom in visual studio code. You can zoom by pressing control plus. This is useful for me. Because I am recording videos. But if you need to record something. Your screen or you want to see big. In a big monitor. Then you can use this feature. During this course. If we use any features of visual studio code. I will explain you there. So guys, I have to tell you once in the comment section. Did you use visual studio code before? Or you used code blocks. Like turbo c. I will definitely tell you in the comment section below. This is very important for me. I want to know how many people have already used visual studio code. So guys, I hope you have understood. All the things told in this video. And you guys have installed your visual studio code. You must have installed it well. Guys, if you have any issue. Then tell me in the comment below. You do not hesitate at all. In commenting below. I will take full responsibility. If you have any issue in your id. Or any error comes to you. I will reply to you in the comment below. If you have not installed the compiler and IDE. Then there will be a lot of issue. So you guys must read my pin comment in the description below. There will be any resource. To fix your error. I will put the common errors. So that you guys can solve your error very easily. Guys, many people ask me. What can I do for you? What can we do for you? If you guys want. If you help me. Then you will see a share button below. Press the share button below. If you are connected with any programming group. Or your job. There is a group of programmers. Or if you are in school or college. Then you must have a group on facebook or whatsapp. Share these videos there. I just want this from you guys. So guys, that's all for this video. I hope you guys got everything well. And everything must have gone smooth. So guys, thank you so much for watching this video. And I will see you next time. Thank you."
+}

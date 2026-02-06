@@ -1,0 +1,887 @@
+{
+    "chunks": [
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 0.0,
+            "end": 15.24,
+            "text": " Guys, in this video, I will tell you the basic structure of C program.  From this video, we will start our C programming course.  This video is going to be very important.  So, you must watch this video completely.  So guys, you are seeing this program on your screen"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 15.24,
+            "end": 25.36,
+            "text": " which we had run in the last video.  Guys, we didn't understand this program.  We simply run it and we saw its output  which we saw on the console.  But what does this program actually do"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 25.36,
+            "end": 36.24,
+            "text": " and how does it work?  I am going to tell you all these technicalities in this video.  In very simple layman terms,  I can guarantee you that by the end of this video,  you will be able to understand what this program is,"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 36.24,
+            "end": 52.28,
+            "text": " why it is there, what is preprocessor directive?  I will tell you everything end to end.  So guys, what are the things in our typical C program?  In that, we have preprocessor commands, functions,  variables, statements and expressions, and comments."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 52.28,
+            "end": 63.199999999999996,
+            "text": " You will get to see these things in our C program.  First of all, I would like to talk about this first line  which you are seeing on your screen.  Hash include stdio.h  This is a preprocessor command."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 63.199999999999996,
+            "end": 73.0,
+            "text": " It means that during preprocessing,  our compiler will deal with it.  It means that hash include stdio.h.  What does this mean?  This line simply tells the compiler"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 73.0,
+            "end": 87.08,
+            "text": " that we need a file named stdio.h in this program.  So bring that file to us  and we will put that file in this program.  After that, something will happen to this program.  It means that the contents of stdio.h are needed."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 87.12,
+            "end": 95.64,
+            "text": " Include it in this file.  Include it with this program.  After that, what you are seeing in the end to end,  this is a function.  Now you will say that what is this function?"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 95.64,
+            "end": 103.6,
+            "text": " Where did I get this new word from?  For now, you guys understand that  to break a program into pieces,  I am telling you very roughly that  we use functions."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 103.6,
+            "end": 115.12,
+            "text": " We break a program into pieces  and our routine does one kind of work.  It is called a function.  So we can write a function to add a number,  a function to multiply a number."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 115.16000000000001,
+            "end": 126.16000000000001,
+            "text": " In this way, we break our program into pieces  with the help of a function.  Int main is a special kind of function  because from there the execution of the program starts.  The program starts from there."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 126.16000000000001,
+            "end": 135.16,
+            "text": " Our program will start,  it will enter the int main,  then the calls of the function from there  will go there.  I will explain the functions in detail"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 135.16,
+            "end": 144.16,
+            "text": " in the coming videos.  But now I just want to explain to you  that the int main written here  has the name of the main function.  And it always remains main."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 144.2,
+            "end": 149.2,
+            "text": " In C programming,  where you have written main  and put an open parenthesis  and a close parenthesis,  it means that"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 149.2,
+            "end": 156.2,
+            "text": " my program is starting from here.  But now you will say,  what is this int?  This int is the integer  that this function will return."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 156.2,
+            "end": 167.2,
+            "text": " Every function has a return value.  That is, when you call that function,  it gives you something in return.  Now this function, main,  calls other functions"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 167.2,
+            "end": 177.23999999999998,
+            "text": " and those functions give it something in return.  And it uses that value.  I will give you an example.  If I write add a, b,  that is, add two numbers,"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 177.23999999999998,
+            "end": 184.23999999999998,
+            "text": " a and b,  then it will add a and b from it  and whatever number comes,  it will return it to the main.  Now some of you will say"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 184.23999999999998,
+            "end": 192.23999999999998,
+            "text": " that this main function  is returning int q.  Its return value is int q.  So its return value is int a  because it also returns a number."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 192.23999999999998,
+            "end": 198.23999999999998,
+            "text": " Who?  The one who called it.  That is, your operating system.  I will explain these details to you  in the future."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 198.23999999999998,
+            "end": 204.28,
+            "text": " But for now,  you just understand  that the main function  will return int.  And the int that returns"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 204.28,
+            "end": 212.28,
+            "text": " will go to the operating system.  After this, printf is a different function  that we are using  from the stdio.h header file.  We included it"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 212.28,
+            "end": 220.28,
+            "text": " to use it.  And by using it,  we print on the console  desired output,  that is, the hello word"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 220.28,
+            "end": 225.28,
+            "text": " that we have given in the input  as a string.  And after this, the last line,  that is, return zero.  As I explained to you,"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 225.28,
+            "end": 232.32,
+            "text": " it will give an integer  to the operating system in return.  And zero means  that everything went fine.  If everything went fine,"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 232.32,
+            "end": 239.32,
+            "text": " then it will give zero  in return to our operating system.  So this is our basic structure  of C program.  I hope you understood."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 239.32,
+            "end": 247.32,
+            "text": " Now I want to explain  this basic structure to you  by writing a program.  But we will explore further  in this course"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 247.32,
+            "end": 252.32,
+            "text": " what are variables,  what are functions,  all things.  But for now,  let's assume one thing."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 252.32,
+            "end": 257.32,
+            "text": " Let's assume a scenario  for you.  Suppose you have to make  an assignment in school  and its deadline is tomorrow."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 257.32,
+            "end": 262.36,
+            "text": " So what will you do now?  You don't have time.  So you will do  whatever you can  to complete it."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 262.36,
+            "end": 267.36,
+            "text": " And after that,  you will say that  I will learn the course,  but I have to complete  this assignment now."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 267.36,
+            "end": 272.36,
+            "text": " We will keep this program  in mind  and then we will complete  the whole course.  So let's go"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 272.36,
+            "end": 277.36,
+            "text": " inside my computer.  We will write this program  in Visual Studio Code IDE  and understand  each piece of the program"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 277.36,
+            "end": 282.36,
+            "text": " that how does  what thing work.  So guys,  I have come here  in my Visual Studio Code."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 282.36,
+            "end": 287.36,
+            "text": " And here,  as I told you,  I will click on plus  as soon as I do.  I will be able to make"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 287.36,
+            "end": 292.40000000000003,
+            "text": " a new file there.  And I have made  a new file called  Visual Studio Code.  Now I will write main here."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 292.40000000000003,
+            "end": 297.40000000000003,
+            "text": " As soon as my  Visual Studio Code  Intellisense is giving  me some pop-up  here main"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 297.40000000000003,
+            "end": 302.40000000000003,
+            "text": " and I will click on it  and I got a snippet.  I will write here  int a comma b.  Now don't ask me"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 302.40000000000003,
+            "end": 307.40000000000003,
+            "text": " what is int a and int b  because in the coming  video,  I am going to explain  everything."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 307.40000000000003,
+            "end": 312.40000000000003,
+            "text": " I will explain everything  to you.  Now we are just trying  to write a bare minimum  program."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 312.40000000000003,
+            "end": 317.40000000000003,
+            "text": " After that,  you guys write printf  here and write  enter number a  and then put"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 317.40000000000003,
+            "end": 322.44,
+            "text": " a semicolon here  and along with that  if you press  control d on your  keyboard,"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 322.44,
+            "end": 327.44,
+            "text": " it will be replicated.  There is a shortcut  in Visual Studio Code.  So you guys  can use it."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 327.44,
+            "end": 332.44,
+            "text": " But if yours is not  working and you guys  are not able to  do the shortcut,  for some reason"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 332.44,
+            "end": 337.44,
+            "text": " I am saying one thing  if it is not possible  then you guys  can also copy it.  After this,"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 337.44,
+            "end": 342.44,
+            "text": " we will use a function  called scanf  and I will include here  hash include  http://sddio.h"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 342.44,
+            "end": 347.44,
+            "text": " as I did  in my last video.  I will paste it here  and now I will  write scanf"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 347.48,
+            "end": 352.48,
+            "text": " for printf  and then I will  write %d  and then I will  write m%"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 352.48,
+            "end": 357.48,
+            "text": " m% sorry  m%a  and then  for b  I will write"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 357.48,
+            "end": 362.48,
+            "text": " m%b  Now you guys  will ask what is  this m%  and what is scanf"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 362.48,
+            "end": 367.48,
+            "text": " I will tell you guys  again I am writing  a bare minimum  program here.  Our target here"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 367.48,
+            "end": 372.48,
+            "text": " is to write  a program.  Now you guys  don't have to understand  what it is"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 372.48,
+            "end": 377.52000000000004,
+            "text": " because in the  coming video  I will explain  everything to you  that you won't"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 377.52000000000004,
+            "end": 382.52000000000004,
+            "text": " be able to  forget it even if you  want to.  So as I explained  to you guys"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 382.52000000000004,
+            "end": 387.52000000000004,
+            "text": " hash include  http://sddio.h  is a preprocessor  statement.  After that"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 387.52000000000004,
+            "end": 392.52000000000004,
+            "text": " int main  is our main  function and  this main function  starts the"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 392.52000000000004,
+            "end": 397.52000000000004,
+            "text": " execution of  the program from  here.  I will repeat  again the"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 397.52000000000004,
+            "end": 402.52000000000004,
+            "text": " execution of  the program  starts from  here.  Int a"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 402.52000000000004,
+            "end": 407.56,
+            "text": " b means  I have defined  two integers.  This is what  http://sddio.h"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 407.56,
+            "end": 412.56,
+            "text": " does to us  to take  the value  of a from  the user."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 412.56,
+            "end": 417.56,
+            "text": " That is,  whatever I enter  from the keyboard  will come in  a."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 417.56,
+            "end": 422.56,
+            "text": " M%  is the  address of  the operator.  I will explain"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 422.56,
+            "end": 427.56,
+            "text": " everything.  This is just  a bare minimum  program.  So don't"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 427.56,
+            "end": 432.56,
+            "text": " think that  I didn't explain  it properly.  Don't complain  because M%"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 432.56,
+            "end": 437.6,
+            "text": " is the  address of  the operator.  I have  returned 0"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 437.6,
+            "end": 442.6,
+            "text": " from return 0  which is an  int.  This thing  written here"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 442.6,
+            "end": 447.6,
+            "text": " is an int  and the value  I am returning  is 0.  These two"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 447.6,
+            "end": 452.6,
+            "text": " should match.  If they don't  match,  there will be  an issue."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 452.6,
+            "end": 457.6,
+            "text": " So return 0  is our  return to  the operating  system."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 457.6,
+            "end": 462.6,
+            "text": " Zero value  means  that when  we return  zero,"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 462.6,
+            "end": 467.64000000000004,
+            "text": " it means  that the  return will  be zero.  So if"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 467.64000000000004,
+            "end": 472.64000000000004,
+            "text": " we return  zero,  it means  that the  return will"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 472.64000000000004,
+            "end": 477.64000000000004,
+            "text": " be zero.  So  this is  the  main"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 477.64000000000004,
+            "end": 482.64000000000004,
+            "text": " problem  of  this program.  So  if"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 482.64000000000004,
+            "end": 487.64000000000004,
+            "text": " we return  0,  then  we  return"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 487.64000000000004,
+            "end": 492.64000000000004,
+            "text": " 0.  This  is the  main  problem"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 492.68,
+            "end": 497.68,
+            "text": " of  this program.  So  this  is"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 497.68,
+            "end": 502.68,
+            "text": " the  main  problem  of  this"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 502.68,
+            "end": 507.68,
+            "text": " program.  So  if  we return  0,"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 507.68,
+            "end": 512.68,
+            "text": " then  we  return  0.  So"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 512.68,
+            "end": 517.68,
+            "text": " this  is the  main  problem  of"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 517.68,
+            "end": 522.7199999999999,
+            "text": " this  program.  So  this  is"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 522.7199999999999,
+            "end": 527.7199999999999,
+            "text": " the  main  problem  of  this"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 527.7199999999999,
+            "end": 532.7199999999999,
+            "text": " program.  So  this  is  the"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 532.7199999999999,
+            "end": 537.7199999999999,
+            "text": " main  problem  of  this  program."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 537.7199999999999,
+            "end": 542.7199999999999,
+            "text": " So  if  we return  0,  then"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 542.7199999999999,
+            "end": 547.7199999999999,
+            "text": " we  return  0.  So  this"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 547.7199999999999,
+            "end": 552.76,
+            "text": " is  the  main  problem  of"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 552.76,
+            "end": 557.76,
+            "text": " this  program.  So  if  we return"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 557.76,
+            "end": 562.76,
+            "text": " 0,  then  we  return  0."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 562.76,
+            "end": 567.76,
+            "text": " So  this  is the  main  problem"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 567.76,
+            "end": 572.76,
+            "text": " of  this  program.  So  if"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 572.76,
+            "end": 577.76,
+            "text": " we return  0,  then  we  return"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 577.76,
+            "end": 583.8,
+            "text": " 0.  So  this  is the  main"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 583.8,
+            "end": 588.8,
+            "text": " problem  of  this  program,  So"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 588.8,
+            "end": 593.8,
+            "text": " if  we return  0,  then  we"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 593.8,
+            "end": 598.8,
+            "text": " return  0.  So  if  we return"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 598.8,
+            "end": 603.8,
+            "text": " 0,  then  we  return  0."
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 603.8,
+            "end": 608.8,
+            "text": " So  if  we return  0,  then"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 608.8,
+            "end": 623.8,
+            "text": " for your interest and for the completeness of this course  how does the compiler work, how does the linker work  and what are the steps that compiler has to take  to complete a program's compilation  guys, to convert a C program into an executable"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 623.8,
+            "end": 638.8,
+            "text": " compiler has to take these steps  preprocessing, then there is our compilation, then there is assembly  and then there is linking, I want to illustrate this process  here and show you, I will repeat myself again  so that you don't get confused, that's totally ok"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 638.8,
+            "end": 653.8,
+            "text": " if you are a beginner, then focus on writing the program  I am telling you this just to raise your interest  so I will delete this harry.txt by pressing shift delete  along with that I will delete a.txt by pressing shift delete  now what I will do here, I will clear my terminal"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 653.8,
+            "end": 668.8,
+            "text": " so you can clear your terminal by writing clear in windows  after this I will write gcc-vol-savetems  now you will ask what am I writing  this is simply flags of gcc  you can write it as it is"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 668.8,
+            "end": 683.8,
+            "text": " and then I will demonstrate it from main.c  I will write main.c here  and then I will write minus o and write harry  because I want to see harry.txt as an executable  as soon as I hit enter, you will see a bunch of files"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 683.8,
+            "end": 698.8,
+            "text": " one is main.s, one is main.o, one is main.i  and our harry.txt is also ready  now I will explain all these 4 processes  preprocessing, compilation, assembly and linking  what are these 4 processes"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 698.8,
+            "end": 713.8,
+            "text": " first step is preprocessing  in preprocessing, we remove the comments of our program  we expand the macros  all the files including hash are saved in one file  and we stick it here"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 713.8,
+            "end": 728.8,
+            "text": " I have not told you what comments are  if I write harry is a good boy, it will not execute  comments simply help the programmer  to put any information  if you want to put date, author's name"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 728.8,
+            "end": 743.8,
+            "text": " and you want it not to execute, you can write it  I will tell you about comments in upcoming videos  in preprocessing, comments are removed  macros are expanded and all the hash included statements are resolved  and this preprocessed output is stored in .i file"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 743.8,
+            "end": 758.8,
+            "text": " I will show you this .i file  what it has done is  it has removed contents of hash and  after expanding macros  it has written your program in .i file"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 758.8,
+            "end": 773.8,
+            "text": " you will say I have not written this, it has removed contents of stdio.h  if you would have included more files  you would have seen that content  and you can see what you have written  and what is included is above it"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 773.8,
+            "end": 788.8,
+            "text": " so .i file has preprocessed output  now in compiling process  .i file is converted in assembly level instructions  and that file is saved with .s extension  as you can see this .s file"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 788.8,
+            "end": 803.8,
+            "text": " is assembly level instructions  I will not tell you to understand these instructions  I just want to tell you that in assembly level instructions  this program has been converted  so this was our second process compilation"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 803.8,
+            "end": 818.8,
+            "text": " now we will talk about assembly  now this .s file which has assembly language  we want to convert it in machine level instructions  literally in those instructions which our CPU will understand  so if you open this .o file"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 818.8,
+            "end": 833.8,
+            "text": " you can see that you are not able to open it  because these are binary files, machine level instructions  now let's talk about final phase which is linking  linker makes .o files executable  which is harry.exe"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 833.8,
+            "end": 848.8,
+            "text": " so that you can combine all the  functions written in different files  and run them in one place  we have two types of linking, static linking and dynamic linking  like .dll files in windows are dynamic linking"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 848.8,
+            "end": 863.8,
+            "text": " I will cover all these things in another video  now we will focus on basic C  and when you will write your C programs  you will have a rough idea  what is going on when you write gcc main.c"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 863.8,
+            "end": 878.8,
+            "text": " and .a.exe  and .harry.exe  so guys I hope you understood this video  you understood basic structure of C program  and you understood how to compile"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 878.8,
+            "end": 893.8,
+            "text": " and how to make your executable  so I showed you behind the scenes  so that you can get interested in this course  and before doing C programming  you should understand what is behind the scenes"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 893.8,
+            "end": 908.8,
+            "text": " and what are the steps required to compile  your .exe file or if you are in linux  then you have to make executable file  guys many of you ask me how can you help me  so I will share this video on whatsapp and facebook"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 908.8,
+            "end": 923.8,
+            "text": " and all the social media platforms  I want this course to reach more and more people  and more and more programmers  so if you are in school or college  or if you are working in any other job"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 923.8,
+            "end": 938.8,
+            "text": " then you can share this video  and I will be able to teach C programming to people  and I will be able to bring more advanced courses for you  so I explained everything in this video  step by step"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 938.8,
+            "end": 953.8,
+            "text": " if you are facing any issue in any step  then I will tell you to watch this video again  I will highly recommend you to watch this video  at least twice  in first time you will understand little bit"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 953.8,
+            "end": 968.8,
+            "text": " and in second time you will understand everything clearly  and I will also tell you to take notes  if you will not take notes  then you will forget everything  so I say this course is not going anywhere"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 968.8,
+            "end": 983.8,
+            "text": " so you should take a copy  and keep writing points in it  which you think are important and you can forget  so I hope you all liked this video  that's it for now"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 983.8,
+            "end": 998.8,
+            "text": " thank you so much guys for watching this video  and I will see you in next video  till then bye bye  music  music"
+        },
+        {
+            "number": "4",
+            "title": "Basic_Structure_of_C_Program_in_Hindi_C",
+            "start": 998.8,
+            "end": 1004.8,
+            "text": " music  music"
+        }
+    ],
+    "text": " Guys, in this video, I will tell you the basic structure of C program. From this video, we will start our C programming course. This video is going to be very important. So, you must watch this video completely. So guys, you are seeing this program on your screen which we had run in the last video. Guys, we didn't understand this program. We simply run it and we saw its output which we saw on the console. But what does this program actually do and how does it work? I am going to tell you all these technicalities in this video. In very simple layman terms, I can guarantee you that by the end of this video, you will be able to understand what this program is, why it is there, what is preprocessor directive? I will tell you everything end to end. So guys, what are the things in our typical C program? In that, we have preprocessor commands, functions, variables, statements and expressions, and comments. You will get to see these things in our C program. First of all, I would like to talk about this first line which you are seeing on your screen. Hash include stdio.h This is a preprocessor command. It means that during preprocessing, our compiler will deal with it. It means that hash include stdio.h. What does this mean? This line simply tells the compiler that we need a file named stdio.h in this program. So bring that file to us and we will put that file in this program. After that, something will happen to this program. It means that the contents of stdio.h are needed. Include it in this file. Include it with this program. After that, what you are seeing in the end to end, this is a function. Now you will say that what is this function? Where did I get this new word from? For now, you guys understand that to break a program into pieces, I am telling you very roughly that we use functions. We break a program into pieces and our routine does one kind of work. It is called a function. So we can write a function to add a number, a function to multiply a number. In this way, we break our program into pieces with the help of a function. Int main is a special kind of function because from there the execution of the program starts. The program starts from there. Our program will start, it will enter the int main, then the calls of the function from there will go there. I will explain the functions in detail in the coming videos. But now I just want to explain to you that the int main written here has the name of the main function. And it always remains main. In C programming, where you have written main and put an open parenthesis and a close parenthesis, it means that my program is starting from here. But now you will say, what is this int? This int is the integer that this function will return. Every function has a return value. That is, when you call that function, it gives you something in return. Now this function, main, calls other functions and those functions give it something in return. And it uses that value. I will give you an example. If I write add a, b, that is, add two numbers, a and b, then it will add a and b from it and whatever number comes, it will return it to the main. Now some of you will say that this main function is returning int q. Its return value is int q. So its return value is int a because it also returns a number. Who? The one who called it. That is, your operating system. I will explain these details to you in the future. But for now, you just understand that the main function will return int. And the int that returns will go to the operating system. After this, printf is a different function that we are using from the stdio.h header file. We included it to use it. And by using it, we print on the console desired output, that is, the hello word that we have given in the input as a string. And after this, the last line, that is, return zero. As I explained to you, it will give an integer to the operating system in return. And zero means that everything went fine. If everything went fine, then it will give zero in return to our operating system. So this is our basic structure of C program. I hope you understood. Now I want to explain this basic structure to you by writing a program. But we will explore further in this course what are variables, what are functions, all things. But for now, let's assume one thing. Let's assume a scenario for you. Suppose you have to make an assignment in school and its deadline is tomorrow. So what will you do now? You don't have time. So you will do whatever you can to complete it. And after that, you will say that I will learn the course, but I have to complete this assignment now. We will keep this program in mind and then we will complete the whole course. So let's go inside my computer. We will write this program in Visual Studio Code IDE and understand each piece of the program that how does what thing work. So guys, I have come here in my Visual Studio Code. And here, as I told you, I will click on plus as soon as I do. I will be able to make a new file there. And I have made a new file called Visual Studio Code. Now I will write main here. As soon as my Visual Studio Code Intellisense is giving me some pop-up here main and I will click on it and I got a snippet. I will write here int a comma b. Now don't ask me what is int a and int b because in the coming video, I am going to explain everything. I will explain everything to you. Now we are just trying to write a bare minimum program. After that, you guys write printf here and write enter number a and then put a semicolon here and along with that if you press control d on your keyboard, it will be replicated. There is a shortcut in Visual Studio Code. So you guys can use it. But if yours is not working and you guys are not able to do the shortcut, for some reason I am saying one thing if it is not possible then you guys can also copy it. After this, we will use a function called scanf and I will include here hash include http://sddio.h as I did in my last video. I will paste it here and now I will write scanf for printf and then I will write %d and then I will write m% m% sorry m%a and then for b I will write m%b Now you guys will ask what is this m% and what is scanf I will tell you guys again I am writing a bare minimum program here. Our target here is to write a program. Now you guys don't have to understand what it is because in the coming video I will explain everything to you that you won't be able to forget it even if you want to. So as I explained to you guys hash include http://sddio.h is a preprocessor statement. After that int main is our main function and this main function starts the execution of the program from here. I will repeat again the execution of the program starts from here. Int a b means I have defined two integers. This is what http://sddio.h does to us to take the value of a from the user. That is, whatever I enter from the keyboard will come in a. M% is the address of the operator. I will explain everything. This is just a bare minimum program. So don't think that I didn't explain it properly. Don't complain because M% is the address of the operator. I have returned 0 from return 0 which is an int. This thing written here is an int and the value I am returning is 0. These two should match. If they don't match, there will be an issue. So return 0 is our return to the operating system. Zero value means that when we return zero, it means that the return will be zero. So if we return zero, it means that the return will be zero. So this is the main problem of this program. So if we return 0, then we return 0. This is the main problem of this program. So this is the main problem of this program. So if we return 0, then we return 0. So this is the main problem of this program. So this is the main problem of this program. So this is the main problem of this program. So if we return 0, then we return 0. So this is the main problem of this program. So if we return 0, then we return 0. So this is the main problem of this program. So if we return 0, then we return 0. So this is the main problem of this program, So if we return 0, then we return 0. So if we return 0, then we return 0. So if we return 0, then for your interest and for the completeness of this course how does the compiler work, how does the linker work and what are the steps that compiler has to take to complete a program's compilation guys, to convert a C program into an executable compiler has to take these steps preprocessing, then there is our compilation, then there is assembly and then there is linking, I want to illustrate this process here and show you, I will repeat myself again so that you don't get confused, that's totally ok if you are a beginner, then focus on writing the program I am telling you this just to raise your interest so I will delete this harry.txt by pressing shift delete along with that I will delete a.txt by pressing shift delete now what I will do here, I will clear my terminal so you can clear your terminal by writing clear in windows after this I will write gcc-vol-savetems now you will ask what am I writing this is simply flags of gcc you can write it as it is and then I will demonstrate it from main.c I will write main.c here and then I will write minus o and write harry because I want to see harry.txt as an executable as soon as I hit enter, you will see a bunch of files one is main.s, one is main.o, one is main.i and our harry.txt is also ready now I will explain all these 4 processes preprocessing, compilation, assembly and linking what are these 4 processes first step is preprocessing in preprocessing, we remove the comments of our program we expand the macros all the files including hash are saved in one file and we stick it here I have not told you what comments are if I write harry is a good boy, it will not execute comments simply help the programmer to put any information if you want to put date, author's name and you want it not to execute, you can write it I will tell you about comments in upcoming videos in preprocessing, comments are removed macros are expanded and all the hash included statements are resolved and this preprocessed output is stored in .i file I will show you this .i file what it has done is it has removed contents of hash and after expanding macros it has written your program in .i file you will say I have not written this, it has removed contents of stdio.h if you would have included more files you would have seen that content and you can see what you have written and what is included is above it so .i file has preprocessed output now in compiling process .i file is converted in assembly level instructions and that file is saved with .s extension as you can see this .s file is assembly level instructions I will not tell you to understand these instructions I just want to tell you that in assembly level instructions this program has been converted so this was our second process compilation now we will talk about assembly now this .s file which has assembly language we want to convert it in machine level instructions literally in those instructions which our CPU will understand so if you open this .o file you can see that you are not able to open it because these are binary files, machine level instructions now let's talk about final phase which is linking linker makes .o files executable which is harry.exe so that you can combine all the functions written in different files and run them in one place we have two types of linking, static linking and dynamic linking like .dll files in windows are dynamic linking I will cover all these things in another video now we will focus on basic C and when you will write your C programs you will have a rough idea what is going on when you write gcc main.c and .a.exe and .harry.exe so guys I hope you understood this video you understood basic structure of C program and you understood how to compile and how to make your executable so I showed you behind the scenes so that you can get interested in this course and before doing C programming you should understand what is behind the scenes and what are the steps required to compile your .exe file or if you are in linux then you have to make executable file guys many of you ask me how can you help me so I will share this video on whatsapp and facebook and all the social media platforms I want this course to reach more and more people and more and more programmers so if you are in school or college or if you are working in any other job then you can share this video and I will be able to teach C programming to people and I will be able to bring more advanced courses for you so I explained everything in this video step by step if you are facing any issue in any step then I will tell you to watch this video again I will highly recommend you to watch this video at least twice in first time you will understand little bit and in second time you will understand everything clearly and I will also tell you to take notes if you will not take notes then you will forget everything so I say this course is not going anywhere so you should take a copy and keep writing points in it which you think are important and you can forget so I hope you all liked this video that's it for now thank you so much guys for watching this video and I will see you in next video till then bye bye music music music music"
+}
